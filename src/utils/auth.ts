@@ -1,7 +1,7 @@
 import type { AuthSession, UserAccount, UserRole } from '../types/auth';
 
-const USERS_KEY = 'vn_family_tree_users_v1';
-const SESSION_KEY = 'vn_family_tree_session_v1';
+const USERS_KEY = 'vn_family_tree_users_v2';
+const SESSION_KEY = 'vn_family_tree_session_v2';
 
 /**
  * Pure-JS fallback hash (used only when Web Crypto subtle is unavailable, e.g. non-localhost HTTP).
@@ -51,28 +51,25 @@ export async function ensureSeedUsers(): Promise<UserAccount[]> {
     // Fall through to seed default accounts
   }
 
-  const adminSalt = 'nd_admin_seed_v1';
-  const memberSalt = 'nd_member_seed_v1';
+  const adminSalt = 'nd_admin_nvcong89_v2';
   const seeded: UserAccount[] = [
     {
-      id: 'U_ADMIN_1',
-      username: 'admin',
-      fullName: 'Quản trị viên Gia Tộc',
+      id: 'U_ADMIN_NVCONG89',
+      username: 'nvcong89',
+      fullName: 'Quản trị viên (nvcong89)',
       role: 'admin',
       salt: adminSalt,
-      passwordHash: await hashPassword('admin123', adminSalt),
-      createdAt: new Date().toISOString(),
-    },
-    {
-      id: 'U_MEMBER_1',
-      username: 'thanhvien',
-      fullName: 'Thành viên Dòng họ',
-      role: 'member',
-      salt: memberSalt,
-      passwordHash: await hashPassword('123456', memberSalt),
+      passwordHash: await hashPassword('Thanhcong89', adminSalt),
       createdAt: new Date().toISOString(),
     },
   ];
+  // Clear legacy v1 keys if present
+  try {
+    localStorage.removeItem('vn_family_tree_users_v1');
+    localStorage.removeItem('vn_family_tree_session_v1');
+  } catch {
+    // ignore
+  }
   saveUsers(seeded);
   return seeded;
 }
@@ -151,59 +148,6 @@ export async function loginUser(
     username: user.username,
     fullName: user.fullName,
     role: user.role,
-    loggedInAt: new Date().toISOString(),
-  };
-  saveSession(session);
-  return session;
-}
-
-/**
- * Self-registration always assigns 'member' (read-only) role.
- * Only an existing admin can elevate a user's role to 'admin'.
- */
-export async function registerUser(params: {
-  username: string;
-  fullName: string;
-  password: string;
-}): Promise<AuthSession> {
-  const users = await ensureSeedUsers();
-  const cleanUsername = params.username.trim().toLowerCase();
-  const cleanFullName = params.fullName.trim();
-
-  if (!/^[a-z0-9_.-]{3,30}$/i.test(cleanUsername)) {
-    throw new Error(
-      'Tên đăng nhập gồm 3–30 ký tự chữ, số hoặc dấu gạch dưới/chấm (không dấu cách).'
-    );
-  }
-  if (!cleanFullName) {
-    throw new Error('Vui lòng nhập họ và tên.');
-  }
-  if (params.password.length < 6) {
-    throw new Error('Mật khẩu phải có ít nhất 6 ký tự.');
-  }
-  if (users.some((u) => u.username.toLowerCase() === cleanUsername)) {
-    throw new Error('Tên đăng nhập này đã được sử dụng.');
-  }
-
-  const salt = generateSalt();
-  const newUser: UserAccount = {
-    id: `U_${Date.now()}_${Math.floor(Math.random() * 1000)}`,
-    username: cleanUsername,
-    fullName: cleanFullName,
-    role: 'member',
-    salt,
-    passwordHash: await hashPassword(params.password, salt),
-    createdAt: new Date().toISOString(),
-  };
-
-  const nextUsers = [...users, newUser];
-  saveUsers(nextUsers);
-
-  const session: AuthSession = {
-    userId: newUser.id,
-    username: newUser.username,
-    fullName: newUser.fullName,
-    role: newUser.role,
     loggedInAt: new Date().toISOString(),
   };
   saveSession(session);

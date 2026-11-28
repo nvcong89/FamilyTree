@@ -40,7 +40,7 @@ interface HeaderToolbarProps {
   members: FamilyMember[];
   session: AuthSession | null;
   isAdmin: boolean;
-  onOpenAuthModal: (tab: 'login' | 'register' | 'password') => void;
+  onOpenAuthModal: (tab: 'login' | 'password') => void;
   onOpenUserManagement: () => void;
   onLogout: () => void;
   viewMode: ViewMode;
@@ -277,13 +277,6 @@ export const HeaderToolbar: React.FC<HeaderToolbarProps> = ({
               >
                 <LogIn className="w-3.5 h-3.5" />
                 <span>Đăng nhập</span>
-              </button>
-              <button
-                type="button"
-                onClick={() => onOpenAuthModal('register')}
-                className="hidden sm:flex px-2 py-1.5 rounded-lg bg-black/25 hover:bg-black/40 border border-[#E6B84C]/40 text-[#FDE68A] text-[11.5px] font-semibold cursor-pointer"
-              >
-                Đăng ký
               </button>
             </div>
           )}
