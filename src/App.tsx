@@ -500,7 +500,7 @@ export function App() {
         setTimeout(() => treeRef.current?.fitView(), 80);
       }
     },
-    [showToast]
+    [requireAdmin, showToast]
   );
 
   const handleImportJson = useCallback(
@@ -521,7 +521,7 @@ export function App() {
         );
       }
     },
-    [showToast]
+    [requireAdmin, showToast]
   );
 
   const handleExportPng = useCallback(async () => {
@@ -554,7 +554,7 @@ export function App() {
     setCollapsedIds(new Set());
     showToast('Đã khôi phục dữ liệu gốc Dòng Họ Nguyễn Đình.');
     setTimeout(() => treeRef.current?.fitView(), 80);
-  }, [showToast]);
+  }, [requireAdmin, showToast]);
 
   const handleHighlightRelationshipPath = useCallback(
     (pathIds: string[], focusMemberId?: string) => {
