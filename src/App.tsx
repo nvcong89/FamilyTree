@@ -704,6 +704,10 @@ export function App() {
           onClose={() => setSelectedMemberId(null)}
           onSelectMember={handleSelectAndFocusMember}
           onFocusMemberOnTree={handleFocusMemberOnTree}
+          onOpenFocusPedigree={(memberId) => {
+            setSelectedMemberId(memberId);
+            setViewMode('focus');
+          }}
           onTriggerAction={handleTriggerDrawerAction}
           onDeleteMember={handleDeleteMember}
           onOpenRelationshipWith={(memberId) => {
@@ -715,6 +719,7 @@ export function App() {
 
       {/* Modals */}
       <MemberFormModal
+        isAdmin={isAdmin}
         mode={formMode}
         allMembers={dataset.members}
         onClose={() => setFormMode(null)}

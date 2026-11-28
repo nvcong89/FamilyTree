@@ -262,7 +262,14 @@ export const HeaderToolbar: React.FC<HeaderToolbarProps> = ({
               </button>
             </div>
           ) : (
-            <div className="flex items-center gap-1">
+            <div className="flex items-center gap-1.5">
+              <span
+                className="hidden md:inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-black/20 border border-[#E6B84C]/25 text-[#FDE68A]/90 text-[11px] font-medium"
+                title="Đang xem gia phả ở chế độ Khách (không cần đăng nhập)"
+              >
+                <Eye className="w-3 h-3" />
+                <span>Khách • Chỉ xem</span>
+              </span>
               <button
                 type="button"
                 onClick={() => onOpenAuthModal('login')}

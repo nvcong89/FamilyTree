@@ -38,6 +38,7 @@ export interface MemberFormPayload {
 }
 
 interface MemberFormModalProps {
+  isAdmin: boolean;
   mode: MemberModalMode | null;
   allMembers: FamilyMember[];
   onClose: () => void;
@@ -45,12 +46,13 @@ interface MemberFormModalProps {
 }
 
 export const MemberFormModal: React.FC<MemberFormModalProps> = ({
+  isAdmin,
   mode,
   allMembers,
   onClose,
   onSubmit,
 }) => {
-  if (!mode) return null;
+  if (!isAdmin || !mode) return null;
 
   const initialState = (() => {
     if (mode.type === 'edit') {

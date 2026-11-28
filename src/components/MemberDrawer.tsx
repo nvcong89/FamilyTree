@@ -7,6 +7,7 @@ import {
   Calendar,
   Crosshair,
   Edit3,
+  Focus,
   Heart,
   Home,
   Lock,
@@ -39,6 +40,7 @@ interface MemberDrawerProps {
   onClose: () => void;
   onSelectMember: (memberId: string) => void;
   onFocusMemberOnTree: (memberId: string) => void;
+  onOpenFocusPedigree: (memberId: string) => void;
   onTriggerAction: (action: DrawerFormAction) => void;
   onDeleteMember: (memberId: string) => void;
   onOpenRelationshipWith: (memberId: string) => void;
@@ -79,6 +81,7 @@ export const MemberDrawer: React.FC<MemberDrawerProps> = ({
   onClose,
   onSelectMember,
   onFocusMemberOnTree,
+  onOpenFocusPedigree,
   onTriggerAction,
   onDeleteMember,
   onOpenRelationshipWith,
@@ -402,31 +405,66 @@ export const MemberDrawer: React.FC<MemberDrawerProps> = ({
 
         {activeTab === 'actions' && (
           <div className="space-y-3">
+            {/* Read-only exploration tools available to all visitors & members */}
+            <div className="space-y-2">
+              <p className="text-xs font-semibold text-[#6B5B4D]">
+                Điều hướng & Tra cứu nhanh:
+              </p>
+
+              <button
+                type="button"
+                onClick={() => onFocusMemberOnTree(member.id)}
+                className="w-full py-2.5 px-3.5 rounded-xl bg-white hover:bg-[#FAF0DC] border border-[#CBBBA0] text-[#2C1E16] font-semibold text-xs flex items-center gap-2 transition-colors cursor-pointer"
+              >
+                <Crosshair className="w-4 h-4 text-[#2B4C65]" />
+                <span>Định vị trên Sơ đồ cây</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => onOpenFocusPedigree(member.id)}
+                className="w-full py-2.5 px-3.5 rounded-xl bg-white hover:bg-[#FAF0DC] border border-[#CBBBA0] text-[#2C1E16] font-semibold text-xs flex items-center gap-2 transition-colors cursor-pointer"
+              >
+                <Focus className="w-4 h-4 text-[#8B1E1E]" />
+                <span>Xem Phả hệ tập trung quanh người này</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => onOpenRelationshipWith(member.id)}
+                className="w-full py-2.5 px-3.5 rounded-xl bg-white hover:bg-[#FAF0DC] border border-[#CBBBA0] text-[#2C1E16] font-semibold text-xs flex items-center gap-2 transition-colors cursor-pointer"
+              >
+                <Users className="w-4 h-4 text-[#B8860B]" />
+                <span>Tra cứu vai vế với thành viên khác</span>
+              </button>
+            </div>
+
             {!isAdmin && (
-              <div className="p-3.5 rounded-xl bg-[#FFF8EB] border border-[#E6B84C] text-xs text-[#7C4A03] space-y-2">
-                <div className="flex items-center gap-1.5 font-bold text-[#8B1E1E]">
-                  <Lock className="w-4 h-4 shrink-0" />
-                  <span>Chế độ chỉ xem (Khách / Thành viên)</span>
+              <div className="pt-3 border-t border-[#EAE0CC]">
+                <div className="p-3 rounded-xl bg-[#FAF5E8] border border-[#E2D4BA] text-xs text-[#6B5B4D] space-y-2">
+                  <div className="flex items-center gap-1.5 font-semibold text-[#8B1E1E]">
+                    <Lock className="w-3.5 h-3.5 shrink-0" />
+                    <span>Quyền chỉnh sửa dành riêng cho Admin</span>
+                  </div>
+                  <p className="text-[11.5px] leading-relaxed">
+                    Khách và Thành viên có thể xem toàn bộ thông tin, nhưng chỉ
+                    tài khoản <strong>Admin</strong> mới được thêm, sửa hoặc xóa.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={onRequestAdminLogin}
+                    className="px-3 py-1.5 rounded-lg bg-[#8B1E1E] hover:bg-[#681212] text-[#FEF3C7] text-[11.5px] font-semibold cursor-pointer"
+                  >
+                    Đăng nhập Admin để chỉnh sửa
+                  </button>
                 </div>
-                <p className="leading-relaxed">
-                  Chỉ tài khoản <strong>Admin</strong> mới được phép thêm mới,
-                  chỉnh sửa hoặc xóa thông tin thành viên trên cây gia phả.
-                </p>
-                <button
-                  type="button"
-                  onClick={onRequestAdminLogin}
-                  className="px-3 py-1.5 rounded-lg bg-[#8B1E1E] hover:bg-[#681212] text-[#FEF3C7] font-semibold cursor-pointer"
-                >
-                  Đăng nhập tài khoản Admin
-                </button>
               </div>
             )}
 
             {isAdmin && (
-              <>
-                <p className="text-xs text-[#6B5B4D]">
-                  Cập nhật nhanh thành viên và mở rộng nhánh gia phả từ{' '}
-                  <strong>{member.fullName}</strong>:
+              <div className="pt-3 border-t border-[#EAE0CC] space-y-2.5">
+                <p className="text-xs font-semibold text-[#6B5B4D]">
+                  Cập nhật gia phả từ <strong>{member.fullName}</strong>:
                 </p>
 
                 <button
@@ -476,26 +514,8 @@ export const MemberDrawer: React.FC<MemberDrawerProps> = ({
                   <Edit3 className="w-4 h-4 text-[#8B1E1E]" />
                   <span>Chỉnh sửa hồ sơ & ảnh đại diện</span>
                 </button>
-              </>
+              </div>
             )}
-
-            <button
-              type="button"
-              onClick={() => onFocusMemberOnTree(member.id)}
-              className="w-full py-2.5 px-3.5 rounded-xl bg-white hover:bg-[#FAF0DC] border border-[#CBBBA0] text-[#2C1E16] font-semibold text-xs flex items-center gap-2 transition-colors cursor-pointer"
-            >
-              <Crosshair className="w-4 h-4 text-[#2B4C65]" />
-              <span>Định vị trên Sơ đồ cây</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => onOpenRelationshipWith(member.id)}
-              className="w-full py-2.5 px-3.5 rounded-xl bg-white hover:bg-[#FAF0DC] border border-[#CBBBA0] text-[#2C1E16] font-semibold text-xs flex items-center gap-2 transition-colors cursor-pointer"
-            >
-              <Users className="w-4 h-4 text-[#B8860B]" />
-              <span>Tra cứu vai vế với thành viên khác</span>
-            </button>
 
             {isAdmin && (
               <div className="pt-4 border-t border-[#EAE0CC]">
