@@ -8,14 +8,21 @@ import {
   Filter,
   GitBranch,
   ImageDown,
+  KeyRound,
+  LogIn,
+  LogOut,
   Network,
   Printer,
   RotateCcw,
   Search,
+  Shield,
+  ShieldCheck,
   Upload,
+  UserCog,
   UserPlus,
   Users,
 } from 'lucide-react';
+import type { AuthSession } from '../types/auth';
 import type {
   FamilyMember,
   FamilyMetadata,
@@ -28,6 +35,11 @@ import { stripVietnameseAccents } from '../utils/treeLayout';
 interface HeaderToolbarProps {
   metadata: FamilyMetadata;
   members: FamilyMember[];
+  session: AuthSession | null;
+  isAdmin: boolean;
+  onOpenAuthModal: (tab: 'login' | 'register' | 'password') => void;
+  onOpenUserManagement: () => void;
+  onLogout: () => void;
   viewMode: ViewMode;
   onChangeViewMode: (mode: ViewMode) => void;
   filters: TreeFilterOptions;
@@ -48,6 +60,11 @@ interface HeaderToolbarProps {
 export const HeaderToolbar: React.FC<HeaderToolbarProps> = ({
   metadata,
   members,
+  session,
+  isAdmin,
+  onOpenAuthModal,
+  onOpenUserManagement,
+  onLogout,
   viewMode,
   onChangeViewMode,
   filters,
@@ -149,14 +166,93 @@ export const HeaderToolbar: React.FC<HeaderToolbarProps> = ({
             <span>Tra Vai Vế</span>
           </button>
 
-          <button
-            type="button"
-            onClick={onOpenAddNewMember}
-            className="px-2.5 py-1.5 rounded-lg bg-[#D97706] hover:bg-[#B45309] text-xs font-semibold text-white flex items-center gap-1.5 shadow-xs transition-colors cursor-pointer"
-          >
-            <UserPlus className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">Thêm người</span>
-          </button>
+          {isAdmin && (
+            <button
+              type="button"
+              onClick={onOpenAddNewMember}
+              className="px-2.5 py-1.5 rounded-lg bg-[#D97706] hover:bg-[#B45309] text-xs font-semibold text-white flex items-center gap-1.5 shadow-xs transition-colors cursor-pointer"
+            >
+              <UserPlus className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">Thêm người</span>
+            </button>
+          )}
+
+          {/* Auth & Role Status Controls */}
+          {session ? (
+            <div className="flex items-center gap-1.5 bg-black/25 border border-[#E6B84C]/35 rounded-lg px-2 py-1 text-[11.5px]">
+              <span
+                className={`inline-flex items-center gap-1 font-bold ${
+                  isAdmin ? 'text-[#FDE68A]' : 'text-[#E5E7EB]'
+                }`}
+                title={`@${session.username}`}
+              >
+                {isAdmin ? (
+                  <ShieldCheck className="w-3.5 h-3.5 text-[#FBBF24]" />
+                ) : (
+                  <Shield className="w-3.5 h-3.5 text-[#9CA3AF]" />
+                )}
+                <span className="hidden md:inline max-w-[120px] truncate">
+                  {session.fullName}
+                </span>
+                <span
+                  className={`px-1.5 py-0.2 rounded text-[10px] ${
+                    isAdmin
+                      ? 'bg-[#D97706] text-white'
+                      : 'bg-white/15 text-[#FDE68A]'
+                  }`}
+                >
+                  {isAdmin ? 'Admin' : 'Chỉ xem'}
+                </span>
+              </span>
+
+              {isAdmin && (
+                <button
+                  type="button"
+                  onClick={onOpenUserManagement}
+                  className="p-1 rounded hover:bg-white/15 text-[#FDE68A] cursor-pointer"
+                  title="Quản lý tài khoản & Phân quyền"
+                >
+                  <UserCog className="w-3.5 h-3.5" />
+                </button>
+              )}
+
+              <button
+                type="button"
+                onClick={() => onOpenAuthModal('password')}
+                className="p-1 rounded hover:bg-white/15 text-[#FDE68A] cursor-pointer"
+                title="Đổi mật khẩu"
+              >
+                <KeyRound className="w-3.5 h-3.5" />
+              </button>
+
+              <button
+                type="button"
+                onClick={onLogout}
+                className="p-1 rounded hover:bg-white/15 text-[#FCA5A5] cursor-pointer"
+                title="Đăng xuất"
+              >
+                <LogOut className="w-3.5 h-3.5" />
+              </button>
+            </div>
+          ) : (
+            <div className="flex items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => onOpenAuthModal('login')}
+                className="px-2.5 py-1.5 rounded-lg bg-[#FFFDF8] hover:bg-[#FEF3C7] text-[#5B0F0F] text-xs font-bold flex items-center gap-1.5 shadow-xs transition-colors cursor-pointer"
+              >
+                <LogIn className="w-3.5 h-3.5" />
+                <span>Đăng nhập</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => onOpenAuthModal('register')}
+                className="hidden sm:flex px-2.5 py-1.5 rounded-lg bg-black/25 hover:bg-black/40 border border-[#E6B84C]/40 text-[#FDE68A] text-xs font-semibold items-center gap-1 transition-colors cursor-pointer"
+              >
+                <span>Đăng ký</span>
+              </button>
+            </div>
+          )}
 
           {/* View Mode Segmented Control */}
           <div className="flex items-center bg-black/25 rounded-lg p-0.5 border border-[#E6B84C]/30">
@@ -365,34 +461,38 @@ export const HeaderToolbar: React.FC<HeaderToolbarProps> = ({
             <span>Xuất JSON</span>
           </button>
 
-          <button
-            type="button"
-            onClick={() => fileInputRef.current?.click()}
-            className="px-2.5 py-1.5 rounded-lg bg-white hover:bg-[#FAF0DC] border border-[#D4C3A3] text-[#4A3328] font-medium flex items-center gap-1 transition-colors cursor-pointer"
-          >
-            <Upload className="w-3.5 h-3.5" />
-            <span>Nhập JSON</span>
-          </button>
-          <input
-            ref={fileInputRef}
-            type="file"
-            accept=".json,application/json"
-            className="hidden"
-            onChange={(e) => {
-              const f = e.target.files?.[0];
-              if (f) onImportJson(f);
-              e.target.value = '';
-            }}
-          />
+          {isAdmin && (
+            <>
+              <button
+                type="button"
+                onClick={() => fileInputRef.current?.click()}
+                className="px-2.5 py-1.5 rounded-lg bg-white hover:bg-[#FAF0DC] border border-[#D4C3A3] text-[#4A3328] font-medium flex items-center gap-1 transition-colors cursor-pointer"
+              >
+                <Upload className="w-3.5 h-3.5" />
+                <span>Nhập JSON</span>
+              </button>
+              <input
+                ref={fileInputRef}
+                type="file"
+                accept=".json,application/json"
+                className="hidden"
+                onChange={(e) => {
+                  const f = e.target.files?.[0];
+                  if (f) onImportJson(f);
+                  e.target.value = '';
+                }}
+              />
 
-          <button
-            type="button"
-            onClick={onResetDefault}
-            title="Khôi phục dữ liệu gốc từ thư mục raw data"
-            className="p-1.5 rounded-lg bg-white hover:bg-red-50 border border-[#D4C3A3] text-[#7A6855] hover:text-[#8B1E1E] transition-colors cursor-pointer"
-          >
-            <RotateCcw className="w-3.5 h-3.5" />
-          </button>
+              <button
+                type="button"
+                onClick={onResetDefault}
+                title="Khôi phục dữ liệu gốc từ thư mục raw data"
+                className="p-1.5 rounded-lg bg-white hover:bg-red-50 border border-[#D4C3A3] text-[#7A6855] hover:text-[#8B1E1E] transition-colors cursor-pointer"
+              >
+                <RotateCcw className="w-3.5 h-3.5" />
+              </button>
+            </>
+          )}
         </div>
       </div>
     </header>

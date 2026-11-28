@@ -8,6 +8,7 @@ interface FamilyBookViewProps {
   metadata: FamilyMetadata;
   members: FamilyMember[];
   isPrintMode: boolean;
+  isAdmin: boolean;
   onUpdatePreface: (preface: string) => void;
   onSelectMember: (memberId: string) => void;
   onBackToTree: () => void;
@@ -17,6 +18,7 @@ export const FamilyBookView: React.FC<FamilyBookViewProps> = ({
   metadata,
   members,
   isPrintMode,
+  isAdmin,
   onUpdatePreface,
   onSelectMember,
   onBackToTree,
@@ -142,17 +144,19 @@ export const FamilyBookView: React.FC<FamilyBookViewProps> = ({
             </div>
           )}
 
-          <button
-            type="button"
-            onClick={() => {
-              setPrefaceDraft(metadata.preface);
-              setEditingPreface((v) => !v);
-            }}
-            className="px-3 py-1.5 rounded-lg border border-[#CBBBA0] bg-white hover:bg-[#FAF0DC] text-xs font-semibold text-[#4A3328] flex items-center gap-1 cursor-pointer"
-          >
-            <Edit3 className="w-3.5 h-3.5" />
-            <span>Sửa Lời nói đầu</span>
-          </button>
+          {isAdmin && (
+            <button
+              type="button"
+              onClick={() => {
+                setPrefaceDraft(metadata.preface);
+                setEditingPreface((v) => !v);
+              }}
+              className="px-3 py-1.5 rounded-lg border border-[#CBBBA0] bg-white hover:bg-[#FAF0DC] text-xs font-semibold text-[#4A3328] flex items-center gap-1 cursor-pointer"
+            >
+              <Edit3 className="w-3.5 h-3.5" />
+              <span>Sửa Lời nói đầu</span>
+            </button>
+          )}
 
           <button
             type="button"

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { X, GitCommitHorizontal } from 'lucide-react';
 import { AnniversaryModal } from './components/AnniversaryModal';
+import { AuthModal, type AuthModalTab } from './components/AuthModal';
 import { FamilyBookView } from './components/FamilyBookView';
 import { HeaderToolbar } from './components/HeaderToolbar';
 import { MemberDrawer, type DrawerFormAction } from './components/MemberDrawer';
@@ -11,12 +12,15 @@ import {
 } from './components/MemberFormModal';
 import { RelationshipModal } from './components/RelationshipModal';
 import { TreeCanvas, type TreeCanvasHandle } from './components/TreeCanvas';
+import { UserManagementModal } from './components/UserManagementModal';
+import type { AuthSession } from './types/auth';
 import type {
   FamilyMember,
   FamilyTreeDataset,
   TreeFilterOptions,
   ViewMode,
 } from './types/family';
+import { ensureSeedUsers, loadSession, saveSession } from './utils/auth';
 import { extractYear, getNextLunarAnniversary } from './utils/lunar';
 import {
   clearStoredDataset,
@@ -58,7 +62,20 @@ export function App() {
   const [isExportingPng, setIsExportingPng] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
 
+  const [session, setSession] = useState<AuthSession | null>(() => loadSession());
+  const [authModalOpen, setAuthModalOpen] = useState(false);
+  const [authModalTab, setAuthModalTab] = useState<AuthModalTab>('login');
+  const [showUserManagement, setShowUserManagement] = useState(false);
+
+  const isAdmin = session?.role === 'admin';
+
   const treeRef = useRef<TreeCanvasHandle>(null);
+
+  useEffect(() => {
+    ensureSeedUsers().then(() => {
+      setSession((prev) => (prev ? loadSession() : prev));
+    });
+  }, []);
 
   const showToast = useCallback((msg: string) => {
     setToast(msg);
@@ -186,8 +203,17 @@ export function App() {
     setCollapsedIds(next);
   }, [dataset.members]);
 
+  const requireAdmin = useCallback((): boolean => {
+    if (isAdmin) return true;
+    showToast('Chỉ tài khoản Admin mới được phép chỉnh sửa dữ liệu gia phả.');
+    setAuthModalTab('login');
+    setAuthModalOpen(true);
+    return false;
+  }, [isAdmin, showToast]);
+
   const handleTriggerDrawerAction = useCallback(
     (action: DrawerFormAction) => {
+      if (!requireAdmin()) return;
       const map = new Map(dataset.members.map((m) => [m.id, m]));
       if (action.type === 'edit') {
         const m = map.get(action.memberId);
@@ -203,11 +229,12 @@ export function App() {
         if (c) setFormMode({ type: 'add-parent', child: c });
       }
     },
-    [dataset.members]
+    [dataset.members, requireAdmin]
   );
 
   const handleDeleteMember = useCallback(
     (memberId: string) => {
+      if (!requireAdmin()) return;
       setDataset((prev) => ({
         ...prev,
         members: prev.members
@@ -223,11 +250,12 @@ export function App() {
       setSelectedMemberId(null);
       showToast('Đã xóa thành viên khỏi cây gia phả.');
     },
-    [showToast]
+    [requireAdmin, showToast]
   );
 
   const handleFormSubmit = useCallback(
     (mode: MemberModalMode, payload: MemberFormPayload) => {
+      if (!requireAdmin()) return;
       if (mode.type === 'edit') {
         const targetId = mode.member.id;
         const birthYr = extractYear(payload.birthDateSolar) ?? extractYear(payload.birthDateLunar);
@@ -469,6 +497,7 @@ export function App() {
 
   const handleImportJson = useCallback(
     async (file: File) => {
+      if (!requireAdmin()) return;
       try {
         const text = await file.text();
         const imported = parseImportedJsonText(text);
@@ -501,6 +530,7 @@ export function App() {
   }, [showToast]);
 
   const handleResetDefault = useCallback(() => {
+    if (!requireAdmin()) return;
     if (
       !window.confirm(
         'Khôi phục toàn bộ dữ liệu gốc từ thư mục raw data (mọi chỉnh sửa lưu tạm trên trình duyệt sẽ bị thay thế)?'
@@ -538,6 +568,20 @@ export function App() {
       <HeaderToolbar
         metadata={dataset.metadata}
         members={dataset.members}
+        session={session}
+        isAdmin={isAdmin}
+        onOpenAuthModal={(tab) => {
+          setAuthModalTab(tab);
+          setAuthModalOpen(true);
+        }}
+        onOpenUserManagement={() => setShowUserManagement(true)}
+        onLogout={() => {
+          saveSession(null);
+          setSession(null);
+          setFormMode(null);
+          setShowUserManagement(false);
+          showToast('Đã đăng xuất. Hiện đang ở chế độ chỉ xem.');
+        }}
         viewMode={viewMode}
         onChangeViewMode={setViewMode}
         filters={filters}
@@ -548,7 +592,9 @@ export function App() {
           setRelInitialA(selectedMemberId);
           setShowRelationshipModal(true);
         }}
-        onOpenAddNewMember={() => setFormMode({ type: 'add-new' })}
+        onOpenAddNewMember={() => {
+          if (requireAdmin()) setFormMode({ type: 'add-new' });
+        }}
         onSelectSearchMember={handleSelectAndFocusMember}
         onSearchQueryChange={setSearchQuery}
         onExportJson={() => {
@@ -607,7 +653,9 @@ export function App() {
             metadata={dataset.metadata}
             members={dataset.members}
             isPrintMode={viewMode === 'print'}
+            isAdmin={isAdmin}
             onUpdatePreface={(preface) => {
+              if (!requireAdmin()) return;
               setDataset((prev) => ({
                 ...prev,
                 metadata: { ...prev.metadata, preface },
@@ -623,6 +671,11 @@ export function App() {
         <MemberDrawer
           member={selectedMember}
           allMembers={dataset.members}
+          isAdmin={isAdmin}
+          onRequestAdminLogin={() => {
+            setAuthModalTab('login');
+            setAuthModalOpen(true);
+          }}
           onClose={() => setSelectedMemberId(null)}
           onSelectMember={handleSelectAndFocusMember}
           onFocusMemberOnTree={handleFocusMemberOnTree}
@@ -656,6 +709,24 @@ export function App() {
         members={dataset.members}
         onClose={() => setShowAnniversaryModal(false)}
         onSelectMember={handleSelectAndFocusMember}
+      />
+
+      <AuthModal
+        isOpen={authModalOpen}
+        initialTab={authModalTab}
+        currentSession={session}
+        onClose={() => setAuthModalOpen(false)}
+        onSuccess={(nextSession, msg) => {
+          setSession(nextSession);
+          showToast(msg);
+        }}
+      />
+
+      <UserManagementModal
+        isOpen={showUserManagement}
+        currentSession={session}
+        onClose={() => setShowUserManagement(false)}
+        onNotify={showToast}
       />
 
       {/* Toast Notification */}

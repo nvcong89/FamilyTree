@@ -9,6 +9,7 @@ import {
   Edit3,
   Heart,
   Home,
+  Lock,
   MapPin,
   Plus,
   Trash2,
@@ -33,6 +34,8 @@ export type DrawerFormAction =
 interface MemberDrawerProps {
   member: FamilyMember | null;
   allMembers: FamilyMember[];
+  isAdmin: boolean;
+  onRequestAdminLogin: () => void;
   onClose: () => void;
   onSelectMember: (memberId: string) => void;
   onFocusMemberOnTree: (memberId: string) => void;
@@ -71,6 +74,8 @@ const LINEAGE_BADGE: Record<LineageType, { label: string; cls: string }> = {
 export const MemberDrawer: React.FC<MemberDrawerProps> = ({
   member,
   allMembers,
+  isAdmin,
+  onRequestAdminLogin,
   onClose,
   onSelectMember,
   onFocusMemberOnTree,
@@ -397,57 +402,90 @@ export const MemberDrawer: React.FC<MemberDrawerProps> = ({
 
         {activeTab === 'actions' && (
           <div className="space-y-3">
-            <p className="text-xs text-[#6B5B4D]">
-              Cập nhật nhanh thành viên và mở rộng nhánh gia phả từ{' '}
-              <strong>{member.fullName}</strong>:
-            </p>
+            {!isAdmin && (
+              <div className="p-3.5 rounded-xl bg-[#FFF8EB] border border-[#E6B84C] text-xs text-[#7C4A03] space-y-2">
+                <div className="flex items-center gap-1.5 font-bold text-[#8B1E1E]">
+                  <Lock className="w-4 h-4 shrink-0" />
+                  <span>Chế độ chỉ xem (Khách / Thành viên)</span>
+                </div>
+                <p className="leading-relaxed">
+                  Chỉ tài khoản <strong>Admin</strong> mới được phép thêm mới,
+                  chỉnh sửa hoặc xóa thông tin thành viên trên cây gia phả.
+                </p>
+                <button
+                  type="button"
+                  onClick={onRequestAdminLogin}
+                  className="px-3 py-1.5 rounded-lg bg-[#8B1E1E] hover:bg-[#681212] text-[#FEF3C7] font-semibold cursor-pointer"
+                >
+                  Đăng nhập tài khoản Admin
+                </button>
+              </div>
+            )}
 
-            <button
-              type="button"
-              onClick={() =>
-                onTriggerAction({ type: 'add-child', parentId: member.id })
-              }
-              className="w-full py-2.5 px-3.5 rounded-xl bg-[#8B1E1E] hover:bg-[#681212] text-[#FEF3C7] font-semibold text-xs flex items-center gap-2 shadow-xs transition-colors cursor-pointer"
-            >
-              <Plus className="w-4 h-4" />
-              <span>+ Thêm Con cho {member.fullName}</span>
-            </button>
+            {isAdmin && (
+              <>
+                <p className="text-xs text-[#6B5B4D]">
+                  Cập nhật nhanh thành viên và mở rộng nhánh gia phả từ{' '}
+                  <strong>{member.fullName}</strong>:
+                </p>
 
-            <button
-              type="button"
-              onClick={() =>
-                onTriggerAction({ type: 'add-spouse', memberId: member.id })
-              }
-              className="w-full py-2.5 px-3.5 rounded-xl bg-[#FFF8EB] hover:bg-[#F7E9CA] border border-[#D99B26] text-[#7C4A03] font-semibold text-xs flex items-center gap-2 transition-colors cursor-pointer"
-            >
-              <Heart className="w-4 h-4 text-[#9B3D4C]" />
-              <span>
-                + Thêm {member.gender === 'male' ? 'Vợ' : 'Chồng'}
-              </span>
-            </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    onTriggerAction({ type: 'add-child', parentId: member.id })
+                  }
+                  className="w-full py-2.5 px-3.5 rounded-xl bg-[#8B1E1E] hover:bg-[#681212] text-[#FEF3C7] font-semibold text-xs flex items-center gap-2 shadow-xs transition-colors cursor-pointer"
+                >
+                  <Plus className="w-4 h-4" />
+                  <span>+ Thêm Con cho {member.fullName}</span>
+                </button>
 
-            {!hasParent && (
-              <button
-                type="button"
-                onClick={() =>
-                  onTriggerAction({ type: 'add-parent', childId: member.id })
-                }
-                className="w-full py-2.5 px-3.5 rounded-xl bg-white hover:bg-[#FAF0DC] border border-[#CBBBA0] text-[#4A3328] font-semibold text-xs flex items-center gap-2 transition-colors cursor-pointer"
-              >
-                <UserPlus className="w-4 h-4 text-[#2B4C65]" />
-                <span>+ Thêm Cha / Mẹ (mở rộng đời trên)</span>
-              </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    onTriggerAction({ type: 'add-spouse', memberId: member.id })
+                  }
+                  className="w-full py-2.5 px-3.5 rounded-xl bg-[#FFF8EB] hover:bg-[#F7E9CA] border border-[#D99B26] text-[#7C4A03] font-semibold text-xs flex items-center gap-2 transition-colors cursor-pointer"
+                >
+                  <Heart className="w-4 h-4 text-[#9B3D4C]" />
+                  <span>
+                    + Thêm {member.gender === 'male' ? 'Vợ' : 'Chồng'}
+                  </span>
+                </button>
+
+                {!hasParent && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      onTriggerAction({ type: 'add-parent', childId: member.id })
+                    }
+                    className="w-full py-2.5 px-3.5 rounded-xl bg-white hover:bg-[#FAF0DC] border border-[#CBBBA0] text-[#4A3328] font-semibold text-xs flex items-center gap-2 transition-colors cursor-pointer"
+                  >
+                    <UserPlus className="w-4 h-4 text-[#2B4C65]" />
+                    <span>+ Thêm Cha / Mẹ (mở rộng đời trên)</span>
+                  </button>
+                )}
+
+                <button
+                  type="button"
+                  onClick={() =>
+                    onTriggerAction({ type: 'edit', memberId: member.id })
+                  }
+                  className="w-full py-2.5 px-3.5 rounded-xl bg-white hover:bg-[#FAF0DC] border border-[#CBBBA0] text-[#2C1E16] font-semibold text-xs flex items-center gap-2 transition-colors cursor-pointer"
+                >
+                  <Edit3 className="w-4 h-4 text-[#8B1E1E]" />
+                  <span>Chỉnh sửa hồ sơ & ảnh đại diện</span>
+                </button>
+              </>
             )}
 
             <button
               type="button"
-              onClick={() =>
-                onTriggerAction({ type: 'edit', memberId: member.id })
-              }
+              onClick={() => onFocusMemberOnTree(member.id)}
               className="w-full py-2.5 px-3.5 rounded-xl bg-white hover:bg-[#FAF0DC] border border-[#CBBBA0] text-[#2C1E16] font-semibold text-xs flex items-center gap-2 transition-colors cursor-pointer"
             >
-              <Edit3 className="w-4 h-4 text-[#8B1E1E]" />
-              <span>Chỉnh sửa hồ sơ & ảnh đại diện</span>
+              <Crosshair className="w-4 h-4 text-[#2B4C65]" />
+              <span>Định vị trên Sơ đồ cây</span>
             </button>
 
             <button
@@ -459,49 +497,51 @@ export const MemberDrawer: React.FC<MemberDrawerProps> = ({
               <span>Tra cứu vai vế với thành viên khác</span>
             </button>
 
-            <div className="pt-4 border-t border-[#EAE0CC]">
-              {!confirmDelete ? (
-                <button
-                  type="button"
-                  onClick={() => setConfirmDelete(true)}
-                  className="w-full py-2 px-3 rounded-xl border border-red-300 text-red-700 hover:bg-red-50 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
-                >
-                  <Trash2 className="w-3.5 h-3.5" />
-                  <span>Xóa thành viên này</span>
-                </button>
-              ) : (
-                <div className="p-3 rounded-xl bg-red-50 border border-red-300 space-y-2">
-                  <div className="flex items-start gap-2 text-xs text-red-800">
-                    <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
-                    <div>
-                      <strong>Cảnh báo:</strong>{' '}
-                      {relations.children.length > 0
-                        ? `Thành viên này đang có ${relations.children.length} người con. Nếu xóa, các con sẽ mất liên kết cha/mẹ trực tiếp.`
-                        : 'Xác nhận xóa vĩnh viễn thành viên này khỏi cây gia phả?'}
+            {isAdmin && (
+              <div className="pt-4 border-t border-[#EAE0CC]">
+                {!confirmDelete ? (
+                  <button
+                    type="button"
+                    onClick={() => setConfirmDelete(true)}
+                    className="w-full py-2 px-3 rounded-xl border border-red-300 text-red-700 hover:bg-red-50 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
+                  >
+                    <Trash2 className="w-3.5 h-3.5" />
+                    <span>Xóa thành viên này</span>
+                  </button>
+                ) : (
+                  <div className="p-3 rounded-xl bg-red-50 border border-red-300 space-y-2">
+                    <div className="flex items-start gap-2 text-xs text-red-800">
+                      <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
+                      <div>
+                        <strong>Cảnh báo:</strong>{' '}
+                        {relations.children.length > 0
+                          ? `Thành viên này đang có ${relations.children.length} người con. Nếu xóa, các con sẽ mất liên kết cha/mẹ trực tiếp.`
+                          : 'Xác nhận xóa vĩnh viễn thành viên này khỏi cây gia phả?'}
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setConfirmDelete(false);
+                          onDeleteMember(member.id);
+                        }}
+                        className="flex-1 py-1.5 rounded-lg bg-red-700 hover:bg-red-800 text-white text-xs font-bold cursor-pointer"
+                      >
+                        Xác nhận xóa
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setConfirmDelete(false)}
+                        className="flex-1 py-1.5 rounded-lg bg-white border border-gray-300 text-xs font-semibold cursor-pointer"
+                      >
+                        Hủy
+                      </button>
                     </div>
                   </div>
-                  <div className="flex items-center gap-2">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setConfirmDelete(false);
-                        onDeleteMember(member.id);
-                      }}
-                      className="flex-1 py-1.5 rounded-lg bg-red-700 hover:bg-red-800 text-white text-xs font-bold cursor-pointer"
-                    >
-                      Xác nhận xóa
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setConfirmDelete(false)}
-                      className="flex-1 py-1.5 rounded-lg bg-white border border-gray-300 text-xs font-semibold cursor-pointer"
-                    >
-                      Hủy
-                    </button>
-                  </div>
-                </div>
-              )}
-            </div>
+                )}
+              </div>
+            )}
           </div>
         )}
 
