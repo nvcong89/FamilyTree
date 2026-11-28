@@ -462,11 +462,13 @@
     },
     {
       "id": "P_H05_C_008",
-      "fullName": "Nguyễn Văn Ngân",
+      "fullName": "Nguyễn Văn Ngận",
       "gender": "male",
       "generation": 3,
       "isAlive": false,
+      "deathDateLunar": "22/12",
       "birthPlace": "Thôn Lưu Thượng, Phú Túc, Phú Xuyên, Hà Nội",
+      "burialPlace": "Nghĩa trang thôn Lưu Thượng",
       "occupation": "Chủ hộ • Trưởng Họ",
       "biography": "Cụ Trưởng Họ (dòng đầu bảng ghi cột ĐỜI: Đ.06 | Cụ Trưởng Họ)",
       "parentId": "P_H04_C_002",
@@ -478,6 +480,7 @@
           "id": "U_H06_036",
           "personId": "P_H06_SP_033",
           "fullName": "Nguyễn Thị Lịch",
+          "deathDateLunar": "13/08",
           "isAlive": false,
           "marriageOrder": 1,
           "note": "sinh hạ được 2 trai"
@@ -1011,6 +1014,8 @@
       "gender": "female",
       "generation": 3,
       "isAlive": false,
+      "deathDateLunar": "13/08",
+      "burialPlace": "Nghĩa trang thôn Lưu Thượng",
       "parentId": null,
       "fatherId": null,
       "motherId": null,
@@ -1019,7 +1024,8 @@
         {
           "id": "U_H06_036",
           "personId": "P_H05_C_008",
-          "fullName": "Nguyễn Văn Ngân",
+          "fullName": "Nguyễn Văn Ngận",
+          "deathDateLunar": "22/12",
           "isAlive": false,
           "marriageOrder": 1,
           "note": "sinh hạ được 2 trai • Cụ Trưởng Họ (dòng đầu bảng ghi cột ĐỜI: Đ.06 | Cụ Trưởng Họ)"
@@ -1136,7 +1142,8 @@
         {
           "id": "U_H06_056",
           "personId": "P_H05_C_008",
-          "fullName": "Nguyễn Văn Ngân",
+          "fullName": "Nguyễn Văn Ngận",
+          "deathDateLunar": "22/12",
           "isAlive": false,
           "marriageOrder": 2,
           "note": "sinh hạ được 2 trai 2 bà gái • Cụ Trưởng Họ (dòng đầu bảng ghi cột ĐỜI: Đ.06 | Cụ Trưởng Họ)"
@@ -1705,8 +1712,10 @@
       "fullName": "Nguyễn Văn Cự",
       "gender": "male",
       "generation": 5,
-      "isAlive": true,
-      "birthDateSolar": "1961",
+      "isAlive": false,
+      "birthDateSolar": "1/1/1961",
+      "deathDateSolar": "16/11/2022",
+      "deathDateLunar": "23/10/2022",
       "birthPlace": "Thôn Lưu Thượng, Phú Túc, Phú Xuyên, Hà Nội",
       "occupation": "Trưởng Họ",
       "biography": "Tạm quyền trưởng họ 1990–2018; thông tin vợ con ghi tay trên Hộ 07",
@@ -1718,7 +1727,7 @@
         {
           "id": "U_H07_CU_067",
           "personId": "P_H07_SP_CU_063",
-          "fullName": "Trần Thị Miền",
+          "fullName": "Trần Thị Miên",
           "birthYear": "1958",
           "isAlive": true,
           "marriageOrder": 1,
@@ -1738,11 +1747,12 @@
     },
     {
       "id": "P_H07_SP_CU_063",
-      "fullName": "Trần Thị Miền",
+      "fullName": "Trần Thị Miên",
       "gender": "female",
       "generation": 5,
       "isAlive": true,
-      "birthDateSolar": "1958",
+      "birthDateSolar": "1/1/1958",
+      "birthPlace": "Lưu Thượng",
       "parentId": null,
       "fatherId": null,
       "motherId": null,
@@ -1753,7 +1763,9 @@
           "personId": "P_H07_C_062",
           "fullName": "Nguyễn Văn Cự",
           "birthYear": "1961",
-          "isAlive": true,
+          "deathYear": "2022",
+          "deathDateLunar": "23/10/2022",
+          "isAlive": false,
           "marriageOrder": 1,
           "note": "1 trai, 2 gái (ghi tay) • Tạm quyền trưởng họ 1990–2018; thông tin vợ con ghi tay trên Hộ 07"
         }
@@ -1777,6 +1789,7 @@
       "isAlive": true,
       "birthDateSolar": "1989",
       "birthPlace": "Thôn Lưu Thượng, Phú Túc, Phú Xuyên, Hà Nội",
+      "avatar": "data:image/jpeg;base64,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",
       "occupation": "Chủ hộ",
       "biography": "[tay: Đ.N | Nguyễn văn Công. | 1989] (xem tiếp Hộ 07_cont); [tay: Đ.6 | ĐN | Nguyễn văn Công | 1989]; toàn bộ trang viết tay nối tiếp từ Hộ 07",
       "parentId": "P_H07_C_062",
@@ -1787,7 +1800,8 @@
         {
           "id": "U_H07_cont_073",
           "personId": "P_H07_cont_SP_071",
-          "fullName": "Đỗ thị hoài Thanh",
+          "fullName": "Đỗ thị Hoài Thanh",
+          "birthYear": "1989",
           "isAlive": true,
           "marriageOrder": 1,
           "note": "[tay: Sinh 1 Trai gái] • [tay: Vợ | Đỗ thị hoài Thanh]"
@@ -1808,17 +1822,27 @@
     },
     {
       "id": "P_H07_CU_C_065",
-      "fullName": "Nguyễn thị Phiến",
+      "fullName": "Nguyễn Thị Phiến",
       "gender": "female",
       "generation": 6,
       "isAlive": true,
+      "birthDateSolar": "20/10/1987",
       "birthPlace": "Thôn Lưu Thượng, Phú Túc, Phú Xuyên, Hà Nội",
       "biography": "[tay: Nữ | Nguyễn thị Phiến]; Vợ/Chồng: <Chồng>. Trần đình; sinh trai .. gái ...",
       "parentId": "P_H07_C_062",
       "fatherId": "P_H07_C_062",
       "motherId": "P_H07_SP_CU_063",
       "unionId": "U_H07_CU_067",
-      "spouses": [],
+      "spouses": [
+        {
+          "id": "U_7a227846",
+          "personId": "SP_5e0838bd",
+          "fullName": "Trần văn Tường",
+          "birthYear": "1986",
+          "isAlive": true,
+          "marriageOrder": 1
+        }
+      ],
       "childOrder": 2,
       "branch": "Chi I",
       "lineageType": "nu_toc",
@@ -1832,11 +1856,11 @@
     },
     {
       "id": "P_H07_CU_C_066",
-      "fullName": "Nguyễn thị Luyên",
+      "fullName": "Nguyễn Thị Luyến",
       "gender": "female",
       "generation": 6,
       "isAlive": true,
-      "birthDateSolar": "2001",
+      "birthDateSolar": "20/05/2001",
       "birthPlace": "Thôn Lưu Thượng, Phú Túc, Phú Xuyên, Hà Nội",
       "biography": "[tay: Nguyễn thị Luyên | 2001]; Vợ/Chồng: <Chồng >",
       "parentId": "P_H07_C_062",
@@ -1904,10 +1928,13 @@
     },
     {
       "id": "P_H07_cont_SP_071",
-      "fullName": "Đỗ thị hoài Thanh",
+      "fullName": "Đỗ thị Hoài Thanh",
       "gender": "female",
       "generation": 6,
       "isAlive": true,
+      "birthDateSolar": "16/09/1989",
+      "birthPlace": "Phường Bích Đào, Ninh Bình",
+      "avatar": "data:image/jpeg;base64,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",
       "biography": "[tay: Vợ | Đỗ thị hoài Thanh]",
       "parentId": null,
       "fatherId": null,
@@ -1937,12 +1964,12 @@
     },
     {
       "id": "P_H07_cont_C_072",
-      "fullName": "Nguyễn Đỗ Nhật Linh",
+      "fullName": "Nguyễn Đỗ Nhật Minh",
       "gender": "male",
       "generation": 7,
       "isAlive": true,
-      "birthDateSolar": "2017-02-16",
-      "birthDateLunar": "20/01/2017",
+      "birthDateSolar": "2017-02-12",
+      "birthDateLunar": "16/01/2017",
       "birthPlace": "Thôn Lưu Thượng, Phú Túc, Phú Xuyên, Hà Nội",
       "biography": "[tay: Đ7 | ĐN | Nguyễn đỗ nhật Linh | 16-2- 2017] (chữ 'Linh' viết thảo hơi mảnh)",
       "parentId": "P_H07_CU_C_064",
@@ -14483,6 +14510,94 @@
       "sourceImages": [
         "IMG_20230121_181327.jpg",
         "IMG_20230121_181335.jpg"
+      ]
+    },
+    {
+      "id": "P_a503d08b",
+      "fullName": "Nguyễn Đỗ Khánh Linh",
+      "gender": "female",
+      "generation": 7,
+      "isAlive": true,
+      "birthDateSolar": "20/06/2023",
+      "birthPlace": "Thôn Lưu Thượng, Phú Túc, Phú Xuyên, Hà Nội",
+      "parentId": "P_H07_CU_C_064",
+      "fatherId": "P_H07_CU_C_064",
+      "motherId": "P_H07_cont_SP_071",
+      "unionId": "U_H07_cont_073",
+      "spouses": [],
+      "childOrder": 2,
+      "branch": "Chi I",
+      "lineageType": "nu_toc",
+      "hoSo": [
+        "07_cont"
+      ]
+    },
+    {
+      "id": "SP_5e0838bd",
+      "fullName": "Trần văn Tường",
+      "gender": "male",
+      "generation": 6,
+      "isAlive": true,
+      "birthDateSolar": "1986",
+      "birthPlace": "Lưu Thượng",
+      "parentId": null,
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        {
+          "id": "U_7a227846",
+          "personId": "P_H07_CU_C_065",
+          "fullName": "Nguyễn Thị Phiến",
+          "birthYear": "1987",
+          "isAlive": true,
+          "marriageOrder": 1
+        }
+      ],
+      "childOrder": 1,
+      "branch": "Chi I",
+      "lineageType": "re",
+      "hoSo": [
+        "07"
+      ]
+    },
+    {
+      "id": "P_15a15952",
+      "fullName": "Trần Chí Kiên",
+      "gender": "male",
+      "generation": 7,
+      "isAlive": true,
+      "birthDateSolar": "2008",
+      "birthPlace": "Thôn Lưu Thượng, Phú Túc, Phú Xuyên, Hà Nội",
+      "parentId": "P_H07_CU_C_065",
+      "fatherId": "SP_5e0838bd",
+      "motherId": "P_H07_CU_C_065",
+      "unionId": "U_7a227846",
+      "spouses": [],
+      "childOrder": 1,
+      "branch": "Ngoại tộc",
+      "lineageType": "ngoai_toc",
+      "hoSo": [
+        "07"
+      ]
+    },
+    {
+      "id": "P_1113b455",
+      "fullName": "Nguyễn thị Thanh Hường",
+      "gender": "male",
+      "generation": 7,
+      "isAlive": true,
+      "birthDateSolar": "2006",
+      "birthPlace": "Thôn Lưu Thượng, Phú Túc, Phú Xuyên, Hà Nội",
+      "parentId": "P_H07_CU_C_065",
+      "fatherId": "SP_5e0838bd",
+      "motherId": "P_H07_CU_C_065",
+      "unionId": "U_7a227846",
+      "spouses": [],
+      "childOrder": 2,
+      "branch": "Ngoại tộc",
+      "lineageType": "ngoai_toc",
+      "hoSo": [
+        "07"
       ]
     }
   ]
