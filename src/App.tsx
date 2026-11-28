@@ -44,6 +44,7 @@ function generateId(prefix = 'P'): string {
 export function App() {
   const initialLoad = useMemo(() => loadStoredDataset(), []);
   const [dataset, setDataset] = useState<FamilyTreeDataset>(initialLoad.dataset);
+  const [hasLocalEdits, setHasLocalEdits] = useState<boolean>(initialLoad.isDirty);
   const [viewMode, setViewMode] = useState<ViewMode>('top-down');
   const [filters, setFilters] = useState<TreeFilterOptions>({
     generationFilter: 'all',
@@ -95,10 +96,12 @@ export function App() {
     return () => clearTimeout(t);
   }, [toast]);
 
-  // Persist to localStorage whenever dataset updates
+  // Persist to localStorage ONLY when Admin has explicitly edited or imported data
   useEffect(() => {
-    saveDatasetToStorage(dataset);
-  }, [dataset]);
+    if (hasLocalEdits) {
+      saveDatasetToStorage(dataset, true);
+    }
+  }, [dataset, hasLocalEdits]);
 
   const selectedMember = useMemo(
     () => dataset.members.find((m) => m.id === selectedMemberId) || null,
@@ -255,6 +258,7 @@ export function App() {
             spouses: m.spouses.filter((sp) => sp.personId !== memberId),
           })),
       }));
+      setHasLocalEdits(true);
       setSelectedMemberId(null);
       showToast('Đã xóa thành viên khỏi cây gia phả.');
     },
@@ -320,6 +324,7 @@ export function App() {
           }),
         }));
         setFormMode(null);
+        setHasLocalEdits(true);
         showToast(`Đã cập nhật hồ sơ "${payload.fullName}".`);
         return;
       }
@@ -357,6 +362,7 @@ export function App() {
           members: [...prev.members, newMember],
         }));
         setFormMode(null);
+        setHasLocalEdits(true);
         setSelectedMemberId(newId);
         if (payload.parentId) {
           setCollapsedIds((prev) => {
@@ -444,6 +450,7 @@ export function App() {
           ],
         }));
         setFormMode(null);
+        setHasLocalEdits(true);
         setSelectedMemberId(target.id);
         showToast(`Đã thêm hôn phối "${payload.fullName}" cho ${target.fullName}.`);
         return;
@@ -495,6 +502,7 @@ export function App() {
           ],
         }));
         setFormMode(null);
+        setHasLocalEdits(true);
         setSelectedMemberId(parentId);
         showToast(`Đã thêm bậc trên "${payload.fullName}".`);
         setTimeout(() => treeRef.current?.fitView(), 80);
@@ -510,6 +518,7 @@ export function App() {
         const text = await file.text();
         const imported = parseImportedJsonText(text);
         setDataset(imported);
+        setHasLocalEdits(true);
         setSelectedMemberId(null);
         setRelationshipPathIds([]);
         setCollapsedIds(new Set());
@@ -547,6 +556,7 @@ export function App() {
       return;
     }
     clearStoredDataset();
+    setHasLocalEdits(false);
     const fresh = getDefaultDataset();
     setDataset(fresh);
     setSelectedMemberId(null);
@@ -578,6 +588,7 @@ export function App() {
         members={dataset.members}
         session={session}
         isAdmin={isAdmin}
+        hasLocalEdits={hasLocalEdits}
         onOpenAuthModal={(tab) => {
           setAuthModalTab(tab);
           setAuthModalOpen(true);
@@ -605,9 +616,15 @@ export function App() {
         }}
         onSelectSearchMember={handleSelectAndFocusMember}
         onSearchQueryChange={setSearchQuery}
-        onExportJson={() => {
-          exportDatasetJson(dataset);
-          showToast('Đã xuất tệp sao lưu JSON.');
+        onExportJson={async () => {
+          const res = await exportDatasetJson(dataset);
+          if (res === 'saved') {
+            showToast(
+              isAdmin
+                ? 'Đã xuất gia_pha.json! Lưu đè vào src/data/gia_pha.json và git push để đưa lên web.'
+                : 'Đã xuất tệp sao lưu gia_pha.json.'
+            );
+          }
         }}
         onImportJson={handleImportJson}
         onExportPng={handleExportPng}
@@ -685,6 +702,7 @@ export function App() {
                 ...prev,
                 metadata: { ...prev.metadata, preface },
               }));
+              setHasLocalEdits(true);
               showToast('Đã cập nhật Lời nói đầu.');
             }}
             onSelectMember={setSelectedMemberId}

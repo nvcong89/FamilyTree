@@ -22,6 +22,7 @@ interface RawPerson {
   death_date?: string;
   death_calendar?: string;
   burial_site?: string;
+  avatar?: string;
   notes?: string;
   source_images?: string[];
   father_id?: string | null;
@@ -207,6 +208,7 @@ export function adaptRawDataset(raw: RawDataset): FamilyTreeDataset {
           ? 'Thôn Lưu Thượng, Phú Túc, Phú Xuyên, Hà Nội'
           : undefined,
       burialPlace: p.burial_site || undefined,
+      avatar: p.avatar || undefined,
       occupation: occupationParts.length > 0 ? occupationParts.join(' • ') : undefined,
       biography: p.notes || undefined,
       parentId,
