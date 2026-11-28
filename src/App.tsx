@@ -53,7 +53,13 @@ export function App() {
   });
 
   const [selectedMemberId, setSelectedMemberId] = useState<string | null>(null);
-  const [collapsedIds, setCollapsedIds] = useState<Set<string>>(() => new Set());
+  const [collapsedIds, setCollapsedIds] = useState<Set<string>>(() => {
+    const initial = new Set<string>();
+    for (const m of initialLoad.dataset.members) {
+      if (m.generation >= 4) initial.add(m.id);
+    }
+    return initial;
+  });
   const [searchQuery, setSearchQuery] = useState('');
   const [relationshipPathIds, setRelationshipPathIds] = useState<string[]>([]);
 
@@ -200,7 +206,7 @@ export function App() {
   const handleCollapseDeep = useCallback(() => {
     const next = new Set<string>();
     for (const m of dataset.members) {
-      if (m.generation >= 5) next.add(m.id);
+      if (m.generation >= 4) next.add(m.id);
     }
     setCollapsedIds(next);
   }, [dataset.members]);
