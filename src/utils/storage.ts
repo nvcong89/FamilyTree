@@ -25,10 +25,14 @@ export function computeDatasetFingerprint(data: unknown): string {
 }
 
 export function getDefaultDataset(): FamilyTreeDataset {
-  if (isNormalizedDataset(rawGiaPha)) {
-    return structuredClone(rawGiaPha);
+  const bundled: unknown = rawGiaPha;
+  if (isNormalizedDataset(bundled)) {
+    return structuredClone(bundled);
   }
-  return adaptRawDataset(rawGiaPha as Parameters<typeof adaptRawDataset>[0]);
+  if (isRawGenealogyJson(bundled)) {
+    return adaptRawDataset(bundled);
+  }
+  throw new Error('src/data/gia_pha.json không đúng định dạng Gia Phả.');
 }
 
 const BUNDLE_FINGERPRINT = computeDatasetFingerprint(getDefaultDataset());
