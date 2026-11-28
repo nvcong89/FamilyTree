@@ -66,7 +66,13 @@ export interface FamilyTreeDataset {
   members: FamilyMember[];
 }
 
-export type ViewMode = 'top-down' | 'left-right' | 'book' | 'print';
+export type ViewMode =
+  | 'top-down'
+  | 'left-right'
+  | 'focus'
+  | 'directory'
+  | 'book'
+  | 'print';
 
 export interface TreeFilterOptions {
   generationFilter: number | 'all';

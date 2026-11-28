@@ -24,6 +24,7 @@ export const FamilyBookView: React.FC<FamilyBookViewProps> = ({
   onBackToTree,
 }) => {
   const [search, setSearch] = useState('');
+  const [selectedChapterGen, setSelectedChapterGen] = useState<string>('1');
   const [editingPreface, setEditingPreface] = useState(false);
   const [prefaceDraft, setPrefaceDraft] = useState(metadata.preface);
 
@@ -325,7 +326,46 @@ export const FamilyBookView: React.FC<FamilyBookViewProps> = ({
         </section>
 
         {/* DETAILED CHAPTERS BY GENERATION */}
-        {chapters.map((chapter) => (
+        {!isPrintMode && !search.trim() && (
+          <div className="no-print bg-[#FFFDF9] border border-[#D9C7A7] rounded-xl p-3 flex flex-wrap items-center gap-1.5 text-xs">
+            <span className="font-bold text-[#8B1E1E] mr-1">Chọn chương đọc nhanh:</span>
+            <button
+              type="button"
+              onClick={() => setSelectedChapterGen('all')}
+              className={`px-2.5 py-1 rounded-lg border font-semibold cursor-pointer ${
+                selectedChapterGen === 'all'
+                  ? 'bg-[#8B1E1E] text-[#FEF3C7] border-[#8B1E1E]'
+                  : 'bg-white text-[#4A3328] border-[#D4C3A3] hover:bg-[#FAF0DC]'
+              }`}
+            >
+              Tất cả ({chapters.length} chương)
+            </button>
+            {chapters.map((ch) => (
+              <button
+                key={`pill-${ch.generation}`}
+                type="button"
+                onClick={() => setSelectedChapterGen(String(ch.generation))}
+                className={`px-2.5 py-1 rounded-lg border font-semibold cursor-pointer ${
+                  selectedChapterGen === String(ch.generation)
+                    ? 'bg-[#8B1E1E] text-[#FEF3C7] border-[#8B1E1E]'
+                    : 'bg-white text-[#4A3328] border-[#D4C3A3] hover:bg-[#FAF0DC]'
+                }`}
+              >
+                {ch.label} ({ch.members.length})
+              </button>
+            ))}
+          </div>
+        )}
+
+        {chapters
+          .filter(
+            (ch) =>
+              isPrintMode ||
+              Boolean(search.trim()) ||
+              selectedChapterGen === 'all' ||
+              String(ch.generation) === selectedChapterGen
+          )
+          .map((chapter) => (
           <section
             key={chapter.generation}
             className="print-page-break bg-[#FFFDF9] print:bg-white shadow-lg print:shadow-none border border-[#D9C7A7] print:border-0 p-8 sm:p-12 space-y-4"

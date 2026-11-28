@@ -2,7 +2,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { X, GitCommitHorizontal } from 'lucide-react';
 import { AnniversaryModal } from './components/AnniversaryModal';
 import { AuthModal, type AuthModalTab } from './components/AuthModal';
+import { DirectoryStatsView } from './components/DirectoryStatsView';
 import { FamilyBookView } from './components/FamilyBookView';
+import { FocusPedigreeView } from './components/FocusPedigreeView';
 import { HeaderToolbar } from './components/HeaderToolbar';
 import { MemberDrawer, type DrawerFormAction } from './components/MemberDrawer';
 import {
@@ -644,6 +646,23 @@ export function App() {
             onToggleCollapse={handleToggleCollapse}
             onExpandAll={handleExpandAll}
             onCollapseDeep={handleCollapseDeep}
+            onSelectMember={setSelectedMemberId}
+          />
+        )}
+
+        {viewMode === 'focus' && (
+          <FocusPedigreeView
+            members={dataset.members}
+            centerMemberId={selectedMemberId}
+            onCenterChange={setSelectedMemberId}
+            onSelectMember={setSelectedMemberId}
+            onSwitchToTreeAndFocus={handleFocusMemberOnTree}
+          />
+        )}
+
+        {viewMode === 'directory' && (
+          <DirectoryStatsView
+            members={dataset.members}
             onSelectMember={setSelectedMemberId}
           />
         )}
