@@ -1,0 +1,729 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4084" height="2325" viewBox="0 0 4084 2325">
+<defs>
+  <style>
+    .title { font-family: "Times New Roman", Arial, sans-serif; font-weight: bold; fill: #FDE68A; }
+    .subtitle { font-family: Arial, sans-serif; font-weight: bold; fill: #8B0000; }
+    .genlbl { font-family: Arial, sans-serif; font-weight: bold; fill: #8B0000; font-size: 16px; }
+    .chilbl { font-family: Arial, sans-serif; font-weight: bold; fill: #991B1B; font-size: 18px; }
+    .nodename { font-family: Arial, sans-serif; font-weight: bold; fill: #1F2937; font-size: 11px; }
+    .nodedate { font-family: Arial, sans-serif; fill: #4B5563; font-size: 9.5px; }
+    .nodebadge { font-family: Arial, sans-serif; font-weight: bold; fill: #991B1B; font-size: 8.5px; }
+    .footer { font-family: Arial, sans-serif; fill: #7F1D1D; font-size: 14px; }
+  </style>
+</defs>
+<rect x="0" y="0" width="4084" height="2325" fill="#FDF8EC"/>
+<rect x="24" y="24" width="4036" height="2277" fill="none" stroke="#991B1B" stroke-width="6"/>
+<rect x="38" y="38" width="4008" height="2249" fill="none" stroke="#B45309" stroke-width="2.5"/>
+<rect x="1367.0" y="65" width="1350" height="125" rx="18" fill="#991B1B" stroke="#D97706" stroke-width="4"/>
+<text x="2042.0" y="119" text-anchor="middle" class="title" font-size="42">PHẢ ĐỒ DÒNG HỌ NGUYỄN ĐÌNH</text>
+<text x="2042.0" y="161" text-anchor="middle" class="title" font-size="22">THÔN LƯU THƯỢNG – XÃ PHÚ TÚC – HUYỆN PHÚ XUYÊN – HÀ NỘI</text>
+<text x="180" y="115" class="subtitle" font-size="20">TỪ TIỀN TỔ TRƯỚC 1818 ĐẾN ĐỜI 8/9 (2023)</text>
+<text x="180" y="145" class="subtitle" font-size="15">Tổng hợp Gia phả 2004, Phả đồ 2018 &amp; Sổ 2020</text>
+<text x="3904" y="115" text-anchor="end" class="subtitle" font-size="22">PHÁT TRIỂN ĐINH NAM</text>
+<text x="3904" y="145" text-anchor="end" class="subtitle" font-size="15">Số nhà thờ 06 Xóm 7 – Thôn Lưu Thượng</text>
+<text x="125" y="332" text-anchor="middle" class="genlbl">TIỀN TỔ</text>
+<text x="125" y="354" text-anchor="middle" class="genlbl">(Cao Tổ)</text>
+<rect x="52" y="437" width="3980" height="165" fill="#F7EEDB" opacity="0.55"/>
+<text x="125" y="497" text-anchor="middle" class="genlbl">TIỀN TỔ</text>
+<text x="125" y="519" text-anchor="middle" class="genlbl">(Tằng Tổ)</text>
+<text x="125" y="662" text-anchor="middle" class="genlbl">ĐỜI 1</text>
+<text x="125" y="684" text-anchor="middle" class="genlbl">(Cụ Tổ)</text>
+<rect x="52" y="767" width="3980" height="165" fill="#F7EEDB" opacity="0.55"/>
+<text x="125" y="827" text-anchor="middle" class="genlbl">ĐỜI 2</text>
+<text x="125" y="992" text-anchor="middle" class="genlbl">ĐỜI 3</text>
+<rect x="52" y="1097" width="3980" height="165" fill="#F7EEDB" opacity="0.55"/>
+<text x="125" y="1157" text-anchor="middle" class="genlbl">ĐỜI 4</text>
+<text x="125" y="1322" text-anchor="middle" class="genlbl">ĐỜI 5</text>
+<rect x="52" y="1427" width="3980" height="165" fill="#F7EEDB" opacity="0.55"/>
+<text x="125" y="1487" text-anchor="middle" class="genlbl">ĐỜI 6</text>
+<text x="125" y="1652" text-anchor="middle" class="genlbl">ĐỜI 7</text>
+<rect x="52" y="1757" width="3980" height="165" fill="#F7EEDB" opacity="0.55"/>
+<text x="125" y="1817" text-anchor="middle" class="genlbl">ĐỜI 8</text>
+<text x="125" y="1982" text-anchor="middle" class="genlbl">ĐỜI 9</text>
+<text x="125" y="2004" text-anchor="middle" class="genlbl">(Dự phòng)</text>
+<line x1="2112.0" y1="394.0" x2="2112.0" y2="424.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2112.0" y1="424.5" x2="2112.0" y2="455.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2112.0" y1="559.0" x2="2112.0" y2="589.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="263.0" y1="589.5" x2="2155.0" y2="589.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="263.0" y1="589.5" x2="263.0" y2="620.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2155.0" y1="589.5" x2="2155.0" y2="620.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2155.0" y1="724.0" x2="2155.0" y2="742.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1940.0" y1="742.0" x2="3789.0" y2="742.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1940.0" y1="742.0" x2="1940.0" y2="785.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3789.0" y1="742.0" x2="3789.0" y2="785.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1940.0" y1="889.0" x2="1940.0" y2="919.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="865.0" y1="919.5" x2="2542.0" y2="919.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="865.0" y1="919.5" x2="865.0" y2="950.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1467.0" y1="919.5" x2="1467.0" y2="950.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2542.0" y1="919.5" x2="2542.0" y2="950.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="865.0" y1="1054.0" x2="865.0" y2="1084.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="435.0" y1="1084.5" x2="1338.0" y2="1084.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="435.0" y1="1084.5" x2="435.0" y2="1115.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="693.0" y1="1084.5" x2="693.0" y2="1115.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1037.0" y1="1084.5" x2="1037.0" y2="1115.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1338.0" y1="1084.5" x2="1338.0" y2="1115.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="435.0" y1="1219.0" x2="435.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="349.0" y1="1249.5" x2="521.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="349.0" y1="1249.5" x2="349.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="435.0" y1="1249.5" x2="435.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="521.0" y1="1249.5" x2="521.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="435.0" y1="1384.0" x2="435.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="435.0" y1="1414.5" x2="435.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="435.0" y1="1549.0" x2="435.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="435.0" y1="1579.5" x2="435.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="693.0" y1="1219.0" x2="693.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="650.0" y1="1249.5" x2="779.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="650.0" y1="1249.5" x2="650.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="779.0" y1="1249.5" x2="779.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="650.0" y1="1384.0" x2="650.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="650.0" y1="1414.5" x2="650.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="650.0" y1="1549.0" x2="650.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="607.0" y1="1579.5" x2="693.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="607.0" y1="1579.5" x2="607.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="693.0" y1="1579.5" x2="693.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="607.0" y1="1714.0" x2="607.0" y2="1744.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="607.0" y1="1744.5" x2="607.0" y2="1775.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1037.0" y1="1219.0" x2="1037.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1037.0" y1="1249.5" x2="1037.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1037.0" y1="1384.0" x2="1037.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="865.0" y1="1414.5" x2="1166.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="865.0" y1="1414.5" x2="865.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="951.0" y1="1414.5" x2="951.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1037.0" y1="1414.5" x2="1037.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1166.0" y1="1414.5" x2="1166.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="865.0" y1="1549.0" x2="865.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="865.0" y1="1579.5" x2="865.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="951.0" y1="1549.0" x2="951.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="951.0" y1="1579.5" x2="951.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="951.0" y1="1714.0" x2="951.0" y2="1744.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="951.0" y1="1744.5" x2="951.0" y2="1775.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1166.0" y1="1549.0" x2="1166.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1123.0" y1="1579.5" x2="1209.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1123.0" y1="1579.5" x2="1123.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1209.0" y1="1579.5" x2="1209.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1338.0" y1="1219.0" x2="1338.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1295.0" y1="1249.5" x2="1381.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1295.0" y1="1249.5" x2="1295.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1381.0" y1="1249.5" x2="1381.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1295.0" y1="1384.0" x2="1295.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1295.0" y1="1414.5" x2="1295.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1295.0" y1="1549.0" x2="1295.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1295.0" y1="1579.5" x2="1295.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1381.0" y1="1384.0" x2="1381.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1381.0" y1="1414.5" x2="1381.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2542.0" y1="1054.0" x2="2542.0" y2="1084.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1940.0" y1="1084.5" x2="3402.0" y2="1084.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1940.0" y1="1084.5" x2="1940.0" y2="1115.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2800.0" y1="1084.5" x2="2800.0" y2="1115.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3402.0" y1="1084.5" x2="3402.0" y2="1115.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1940.0" y1="1219.0" x2="1940.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1596.0" y1="1249.5" x2="2327.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1596.0" y1="1249.5" x2="1596.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1725.0" y1="1249.5" x2="1725.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1854.0" y1="1249.5" x2="1854.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1983.0" y1="1249.5" x2="1983.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2155.0" y1="1249.5" x2="2155.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2327.0" y1="1249.5" x2="2327.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1596.0" y1="1384.0" x2="1596.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1596.0" y1="1414.5" x2="1596.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1596.0" y1="1549.0" x2="1596.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1553.0" y1="1579.5" x2="1639.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1553.0" y1="1579.5" x2="1553.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1639.0" y1="1579.5" x2="1639.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1854.0" y1="1384.0" x2="1854.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1811.0" y1="1414.5" x2="1897.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1811.0" y1="1414.5" x2="1811.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1897.0" y1="1414.5" x2="1897.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1897.0" y1="1549.0" x2="1897.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="1897.0" y1="1579.5" x2="1897.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2155.0" y1="1384.0" x2="2155.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2112.0" y1="1414.5" x2="2241.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2112.0" y1="1414.5" x2="2112.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2241.0" y1="1414.5" x2="2241.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2112.0" y1="1549.0" x2="2112.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2069.0" y1="1579.5" x2="2155.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2069.0" y1="1579.5" x2="2069.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2155.0" y1="1579.5" x2="2155.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2241.0" y1="1549.0" x2="2241.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2241.0" y1="1579.5" x2="2241.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2800.0" y1="1219.0" x2="2800.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2800.0" y1="1249.5" x2="2800.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2800.0" y1="1384.0" x2="2800.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2499.0" y1="1414.5" x2="3144.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2499.0" y1="1414.5" x2="2499.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2714.0" y1="1414.5" x2="2714.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2929.0" y1="1414.5" x2="2929.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3144.0" y1="1414.5" x2="3144.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2499.0" y1="1549.0" x2="2499.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2499.0" y1="1579.5" x2="2499.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2499.0" y1="1714.0" x2="2499.0" y2="1744.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2413.0" y1="1744.5" x2="2585.0" y2="1744.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2413.0" y1="1744.5" x2="2413.0" y2="1775.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2499.0" y1="1744.5" x2="2499.0" y2="1775.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2585.0" y1="1744.5" x2="2585.0" y2="1775.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2714.0" y1="1549.0" x2="2714.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2714.0" y1="1579.5" x2="2714.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2714.0" y1="1714.0" x2="2714.0" y2="1744.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2671.0" y1="1744.5" x2="2757.0" y2="1744.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2671.0" y1="1744.5" x2="2671.0" y2="1775.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2757.0" y1="1744.5" x2="2757.0" y2="1775.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2929.0" y1="1549.0" x2="2929.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2886.0" y1="1579.5" x2="3015.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2886.0" y1="1579.5" x2="2886.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3015.0" y1="1579.5" x2="3015.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2886.0" y1="1714.0" x2="2886.0" y2="1744.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2843.0" y1="1744.5" x2="2929.0" y2="1744.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2843.0" y1="1744.5" x2="2843.0" y2="1775.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="2929.0" y1="1744.5" x2="2929.0" y2="1775.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3144.0" y1="1549.0" x2="3144.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3101.0" y1="1579.5" x2="3187.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3101.0" y1="1579.5" x2="3101.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3187.0" y1="1579.5" x2="3187.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3402.0" y1="1219.0" x2="3402.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3273.0" y1="1249.5" x2="3531.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3273.0" y1="1249.5" x2="3273.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3402.0" y1="1249.5" x2="3402.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3531.0" y1="1249.5" x2="3531.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3273.0" y1="1384.0" x2="3273.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3273.0" y1="1414.5" x2="3273.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3402.0" y1="1384.0" x2="3402.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3359.0" y1="1414.5" x2="3445.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3359.0" y1="1414.5" x2="3359.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3445.0" y1="1414.5" x2="3445.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3531.0" y1="1384.0" x2="3531.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3531.0" y1="1414.5" x2="3531.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3789.0" y1="889.0" x2="3789.0" y2="919.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3789.0" y1="919.5" x2="3789.0" y2="950.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3789.0" y1="1054.0" x2="3789.0" y2="1084.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3789.0" y1="1084.5" x2="3789.0" y2="1115.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3789.0" y1="1219.0" x2="3789.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3703.0" y1="1249.5" x2="3961.0" y2="1249.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3703.0" y1="1249.5" x2="3703.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3875.0" y1="1249.5" x2="3875.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3961.0" y1="1249.5" x2="3961.0" y2="1280.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3703.0" y1="1384.0" x2="3703.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3617.0" y1="1414.5" x2="3746.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3617.0" y1="1414.5" x2="3617.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3746.0" y1="1414.5" x2="3746.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3617.0" y1="1549.0" x2="3617.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3617.0" y1="1579.5" x2="3617.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3746.0" y1="1549.0" x2="3746.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3703.0" y1="1579.5" x2="3789.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3703.0" y1="1579.5" x2="3703.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3789.0" y1="1579.5" x2="3789.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3961.0" y1="1384.0" x2="3961.0" y2="1414.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3961.0" y1="1414.5" x2="3961.0" y2="1445.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3961.0" y1="1549.0" x2="3961.0" y2="1579.5" stroke="#7F1D1D" stroke-width="1.8"/>
+<line x1="3961.0" y1="1579.5" x2="3961.0" y2="1610.0" stroke="#7F1D1D" stroke-width="1.8"/>
+<rect x="1815.0" y="753.0" width="250" height="22" rx="6" fill="#FEE2E2" stroke="#991B1B" stroke-width="1.5"/>
+<text x="1940.0" y="768.0" text-anchor="middle" class="chilbl" font-size="13">CHI I (Cụ Nguyễn Đình Cẩn)</text>
+<rect x="3664.0" y="753.0" width="250" height="22" rx="6" fill="#FEE2E2" stroke="#991B1B" stroke-width="1.5"/>
+<text x="3789.0" y="768.0" text-anchor="middle" class="chilbl" font-size="13">CHI II (Cụ Nguyễn Văn Thủ)</text>
+<line x1="607.0" y1="1879.0" x2="607.0" y2="1940.0" stroke="#B45309" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="570.0" y="1940.0" width="74" height="78.0" rx="6" fill="#FFFDF7" stroke="#D97706" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="951.0" y1="1879.0" x2="951.0" y2="1940.0" stroke="#B45309" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="914.0" y="1940.0" width="74" height="78.0" rx="6" fill="#FFFDF7" stroke="#D97706" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="2413.0" y1="1879.0" x2="2413.0" y2="1940.0" stroke="#B45309" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="2376.0" y="1940.0" width="74" height="78.0" rx="6" fill="#FFFDF7" stroke="#D97706" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="2499.0" y1="1879.0" x2="2499.0" y2="1940.0" stroke="#B45309" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="2462.0" y="1940.0" width="74" height="78.0" rx="6" fill="#FFFDF7" stroke="#D97706" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="2585.0" y1="1879.0" x2="2585.0" y2="1940.0" stroke="#B45309" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="2548.0" y="1940.0" width="74" height="78.0" rx="6" fill="#FFFDF7" stroke="#D97706" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="2671.0" y1="1879.0" x2="2671.0" y2="1940.0" stroke="#B45309" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="2634.0" y="1940.0" width="74" height="78.0" rx="6" fill="#FFFDF7" stroke="#D97706" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="2757.0" y1="1879.0" x2="2757.0" y2="1940.0" stroke="#B45309" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="2720.0" y="1940.0" width="74" height="78.0" rx="6" fill="#FFFDF7" stroke="#D97706" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="2843.0" y1="1879.0" x2="2843.0" y2="1940.0" stroke="#B45309" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="2806.0" y="1940.0" width="74" height="78.0" rx="6" fill="#FFFDF7" stroke="#D97706" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="2929.0" y1="1879.0" x2="2929.0" y2="1940.0" stroke="#B45309" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="2892.0" y="1940.0" width="74" height="78.0" rx="6" fill="#FFFDF7" stroke="#D97706" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="2075.0" y="290.0" width="74" height="104" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+<text x="2112.0" y="316.0" text-anchor="middle" class="nodename">Nguyễn Duy</text>
+<text x="2112.0" y="329.0" text-anchor="middle" class="nodename">Phương</text>
+<text x="2112.0" y="376.0" text-anchor="middle" class="nodedate">M: 5-5</text>
+<rect x="2075.0" y="455.0" width="74" height="104" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+<text x="2112.0" y="481.0" text-anchor="middle" class="nodename">Nguyễn Đình</text>
+<text x="2112.0" y="494.0" text-anchor="middle" class="nodename">Cử</text>
+<text x="2112.0" y="541.0" text-anchor="middle" class="nodedate">M: 29-11</text>
+<rect x="226.0" y="620.0" width="74" height="104" rx="7" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+<text x="263.0" y="635.0" text-anchor="middle" class="nodebadge">Chi Anh</text>
+<text x="263.0" y="653.0" text-anchor="middle" class="nodename">Nguyễn Quý</text>
+<text x="263.0" y="666.0" text-anchor="middle" class="nodename">Công (Đình</text>
+<text x="263.0" y="679.0" text-anchor="middle" class="nodename">Tiền)</text>
+<text x="263.0" y="706.0" text-anchor="middle" class="nodedate">M: 9-6</text>
+<rect x="2118.0" y="620.0" width="74" height="104" rx="7" fill="#FEE2E2" stroke="#991B1B" stroke-width="2"/>
+<text x="2155.0" y="635.0" text-anchor="middle" class="nodebadge">Hộ 04</text>
+<text x="2155.0" y="653.0" text-anchor="middle" class="nodename">Nguyễn Đình</text>
+<text x="2155.0" y="666.0" text-anchor="middle" class="nodename">Dự (tức</text>
+<text x="2155.0" y="679.0" text-anchor="middle" class="nodename">Đạt)</text>
+<text x="2155.0" y="706.0" text-anchor="middle" class="nodedate">M: 12-5</text>
+<rect x="1903.0" y="785.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1940.0" y="800.0" text-anchor="middle" class="nodebadge">Hộ 05</text>
+<text x="1940.0" y="818.0" text-anchor="middle" class="nodename">Nguyễn Đình</text>
+<text x="1940.0" y="831.0" text-anchor="middle" class="nodename">Cẩn</text>
+<text x="1940.0" y="871.0" text-anchor="middle" class="nodedate">M: 27-9</text>
+<rect x="828.0" y="950.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="865.0" y="965.0" text-anchor="middle" class="nodebadge">Hộ 06</text>
+<text x="865.0" y="983.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="865.0" y="996.0" text-anchor="middle" class="nodename">Ngân</text>
+<rect x="398.0" y="1115.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="435.0" y="1130.0" text-anchor="middle" class="nodebadge">Hộ 07</text>
+<text x="435.0" y="1148.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="435.0" y="1161.0" text-anchor="middle" class="nodename">Lãm</text>
+<text x="435.0" y="1201.0" text-anchor="middle" class="nodedate">M: 3-8</text>
+<rect x="312.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="349.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 08</text>
+<text x="349.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="349.0" y="1326.0" text-anchor="middle" class="nodename">Minh</text>
+<rect x="398.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="435.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 07</text>
+<text x="435.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="435.0" y="1326.0" text-anchor="middle" class="nodename">Cự</text>
+<text x="435.0" y="1366.0" text-anchor="middle" class="nodedate">S: 1961</text>
+<rect x="398.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="435.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 07*</text>
+<text x="435.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="435.0" y="1491.0" text-anchor="middle" class="nodename">Công</text>
+<text x="435.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1989</text>
+<rect x="398.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="435.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 07*</text>
+<text x="435.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Đỗ</text>
+<text x="435.0" y="1656.0" text-anchor="middle" class="nodename">Nhật Linh</text>
+<text x="435.0" y="1696.0" text-anchor="middle" class="nodedate">S: 16-2-2017</text>
+<rect x="484.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="521.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 07</text>
+<text x="521.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="521.0" y="1326.0" text-anchor="middle" class="nodename">Cơ</text>
+<rect x="656.0" y="1115.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="693.0" y="1130.0" text-anchor="middle" class="nodebadge">Hộ 09</text>
+<text x="693.0" y="1148.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="693.0" y="1161.0" text-anchor="middle" class="nodename">Thiệp</text>
+<text x="693.0" y="1201.0" text-anchor="middle" class="nodedate">M: 16-12</text>
+<rect x="613.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="650.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 10</text>
+<text x="650.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="650.0" y="1326.0" text-anchor="middle" class="nodename">Dao</text>
+<text x="650.0" y="1366.0" text-anchor="middle" class="nodedate">1938 – 24-3</text>
+<rect x="613.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="650.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 11</text>
+<text x="650.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="650.0" y="1491.0" text-anchor="middle" class="nodename">Chính</text>
+<text x="650.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1-2-1958</text>
+<rect x="570.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="607.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 12</text>
+<text x="607.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="607.0" y="1656.0" text-anchor="middle" class="nodename">Chỉ</text>
+<text x="607.0" y="1696.0" text-anchor="middle" class="nodedate">S: 1986</text>
+<rect x="570.0" y="1775.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="607.0" y="1790.0" text-anchor="middle" class="nodebadge">Hộ 12</text>
+<text x="607.0" y="1808.0" text-anchor="middle" class="nodename">Nguyễn Gia</text>
+<text x="607.0" y="1821.0" text-anchor="middle" class="nodename">Hưng</text>
+<text x="607.0" y="1861.0" text-anchor="middle" class="nodedate">S: 18-4-2020</text>
+<rect x="656.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="693.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 13</text>
+<text x="693.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="693.0" y="1656.0" text-anchor="middle" class="nodename">Tiên</text>
+<text x="693.0" y="1696.0" text-anchor="middle" class="nodedate">S: 1989</text>
+<rect x="742.0" y="1280.0" width="74" height="104" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<text x="779.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 14 • Liệt sỹ</text>
+<text x="779.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="779.0" y="1326.0" text-anchor="middle" class="nodename">Nghĩa</text>
+<text x="779.0" y="1366.0" text-anchor="middle" class="nodedate">1944 –</text>
+<text x="779.0" y="1376.0" text-anchor="middle" class="nodedate">29-11-1967?</text>
+<rect x="1000.0" y="1115.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1037.0" y="1130.0" text-anchor="middle" class="nodebadge">Hộ 15</text>
+<text x="1037.0" y="1148.0" text-anchor="middle" class="nodename">Nguyễn Đức</text>
+<text x="1037.0" y="1161.0" text-anchor="middle" class="nodename">Nhuận</text>
+<text x="1037.0" y="1201.0" text-anchor="middle" class="nodedate">M: 16-2-1944</text>
+<rect x="1000.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1037.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 16</text>
+<text x="1037.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Đức</text>
+<text x="1037.0" y="1326.0" text-anchor="middle" class="nodename">Thuận</text>
+<text x="1037.0" y="1366.0" text-anchor="middle" class="nodedate">1942 – 07-</text>
+<text x="1037.0" y="1376.0" text-anchor="middle" class="nodedate">01-2009</text>
+<rect x="828.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="865.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 17</text>
+<text x="865.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Đức</text>
+<text x="865.0" y="1491.0" text-anchor="middle" class="nodename">Thành</text>
+<text x="865.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1966</text>
+<rect x="828.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="865.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 18</text>
+<text x="865.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Đức</text>
+<text x="865.0" y="1656.0" text-anchor="middle" class="nodename">Chung</text>
+<text x="865.0" y="1696.0" text-anchor="middle" class="nodedate">S: 1993</text>
+<rect x="914.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="951.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 19</text>
+<text x="951.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Đức</text>
+<text x="951.0" y="1491.0" text-anchor="middle" class="nodename">Thủy</text>
+<text x="951.0" y="1531.0" text-anchor="middle" class="nodedate">S: 13-8-1968</text>
+<rect x="914.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="951.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 20</text>
+<text x="951.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Đức</text>
+<text x="951.0" y="1656.0" text-anchor="middle" class="nodename">Huy</text>
+<text x="951.0" y="1696.0" text-anchor="middle" class="nodedate">S: 15-2-1996</text>
+<rect x="914.0" y="1775.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="951.0" y="1790.0" text-anchor="middle" class="nodebadge">Hộ 20</text>
+<text x="951.0" y="1808.0" text-anchor="middle" class="nodename">Nguyễn Đức</text>
+<text x="951.0" y="1821.0" text-anchor="middle" class="nodename">Hưng</text>
+<text x="951.0" y="1861.0" text-anchor="middle" class="nodedate">S: 23-2-2021</text>
+<text x="951.0" y="1871.0" text-anchor="middle" class="nodedate">(12-1-TSửu)</text>
+<rect x="1000.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1037.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 21</text>
+<text x="1037.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Đức</text>
+<text x="1037.0" y="1491.0" text-anchor="middle" class="nodename">Thanh</text>
+<text x="1037.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1973</text>
+<rect x="1129.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1166.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 22</text>
+<text x="1166.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Đức</text>
+<text x="1166.0" y="1491.0" text-anchor="middle" class="nodename">Thọ</text>
+<text x="1166.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1969</text>
+<rect x="1086.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1123.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 23</text>
+<text x="1123.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Đức</text>
+<text x="1123.0" y="1656.0" text-anchor="middle" class="nodename">Vinh</text>
+<text x="1123.0" y="1696.0" text-anchor="middle" class="nodedate">S: 2010</text>
+<rect x="1172.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1209.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 24</text>
+<text x="1209.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Đức</text>
+<text x="1209.0" y="1656.0" text-anchor="middle" class="nodename">Anh</text>
+<text x="1209.0" y="1696.0" text-anchor="middle" class="nodedate">S: 2015</text>
+<rect x="1301.0" y="1115.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1338.0" y="1130.0" text-anchor="middle" class="nodebadge">Hộ 25</text>
+<text x="1338.0" y="1148.0" text-anchor="middle" class="nodename">Nguyễn Đức</text>
+<text x="1338.0" y="1161.0" text-anchor="middle" class="nodename">Thảo</text>
+<text x="1338.0" y="1201.0" text-anchor="middle" class="nodedate">M: 9-6</text>
+<rect x="1258.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1295.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 26</text>
+<text x="1295.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1295.0" y="1326.0" text-anchor="middle" class="nodename">Tuấn</text>
+<text x="1295.0" y="1366.0" text-anchor="middle" class="nodedate">S: 1965</text>
+<rect x="1258.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1295.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 27</text>
+<text x="1295.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1295.0" y="1491.0" text-anchor="middle" class="nodename">Hay</text>
+<text x="1295.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1993</text>
+<rect x="1258.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1295.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 27</text>
+<text x="1295.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1295.0" y="1656.0" text-anchor="middle" class="nodename">Đức Hùng</text>
+<text x="1295.0" y="1696.0" text-anchor="middle" class="nodedate">S: 10-9-2020</text>
+<rect x="1344.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1381.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 28</text>
+<text x="1381.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1381.0" y="1326.0" text-anchor="middle" class="nodename">Vương</text>
+<text x="1381.0" y="1366.0" text-anchor="middle" class="nodedate">S: 1968</text>
+<rect x="1344.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1381.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 29</text>
+<text x="1381.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1381.0" y="1491.0" text-anchor="middle" class="nodename">Vinh</text>
+<text x="1381.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1998</text>
+<rect x="1430.0" y="950.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1467.0" y="965.0" text-anchor="middle" class="nodebadge">Hộ 30</text>
+<text x="1467.0" y="983.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1467.0" y="996.0" text-anchor="middle" class="nodename">Vọng</text>
+<text x="1467.0" y="1036.0" text-anchor="middle" class="nodedate">M: 15-7</text>
+<rect x="2505.0" y="950.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2542.0" y="965.0" text-anchor="middle" class="nodebadge">Hộ 31</text>
+<text x="2542.0" y="983.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2542.0" y="996.0" text-anchor="middle" class="nodename">Kiền</text>
+<text x="2542.0" y="1036.0" text-anchor="middle" class="nodedate">M: 17- 4-1958</text>
+<rect x="1903.0" y="1115.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1940.0" y="1130.0" text-anchor="middle" class="nodebadge">Hộ 32</text>
+<text x="1940.0" y="1148.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1940.0" y="1161.0" text-anchor="middle" class="nodename">Vượng</text>
+<text x="1940.0" y="1201.0" text-anchor="middle" class="nodedate">12-10-1899 –</text>
+<text x="1940.0" y="1211.0" text-anchor="middle" class="nodedate">27-10-1947</text>
+<rect x="1559.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1596.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 33</text>
+<text x="1596.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1596.0" y="1326.0" text-anchor="middle" class="nodename">Mục</text>
+<text x="1596.0" y="1366.0" text-anchor="middle" class="nodedate">1929 –</text>
+<text x="1596.0" y="1376.0" text-anchor="middle" class="nodedate">04-11-2008</text>
+<rect x="1559.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1596.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 34</text>
+<text x="1596.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1596.0" y="1491.0" text-anchor="middle" class="nodename">Ý</text>
+<text x="1596.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1982</text>
+<rect x="1516.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1553.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 35</text>
+<text x="1553.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Huy</text>
+<text x="1553.0" y="1656.0" text-anchor="middle" class="nodename">Hoàng</text>
+<text x="1553.0" y="1696.0" text-anchor="middle" class="nodedate">S: 2003</text>
+<rect x="1602.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1639.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 36</text>
+<text x="1639.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn</text>
+<text x="1639.0" y="1656.0" text-anchor="middle" class="nodename">Trung Kiên</text>
+<text x="1639.0" y="1696.0" text-anchor="middle" class="nodedate">S: 2007</text>
+<rect x="1688.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1725.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 32</text>
+<text x="1725.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1725.0" y="1326.0" text-anchor="middle" class="nodename">Diệu</text>
+<text x="1725.0" y="1366.0" text-anchor="middle" class="nodedate">1934 – 2-8</text>
+<rect x="1817.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1854.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 37</text>
+<text x="1854.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1854.0" y="1326.0" text-anchor="middle" class="nodename">Chiêm</text>
+<text x="1854.0" y="1366.0" text-anchor="middle" class="nodedate">1938 –</text>
+<text x="1854.0" y="1376.0" text-anchor="middle" class="nodedate">15-7-2008</text>
+<rect x="1774.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1811.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 38</text>
+<text x="1811.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1811.0" y="1491.0" text-anchor="middle" class="nodename">Mùa</text>
+<text x="1811.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1976</text>
+<rect x="1860.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1897.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 39</text>
+<text x="1897.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1897.0" y="1491.0" text-anchor="middle" class="nodename">Xiêm</text>
+<text x="1897.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1980</text>
+<rect x="1860.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1897.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 40</text>
+<text x="1897.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1897.0" y="1656.0" text-anchor="middle" class="nodename">Cường</text>
+<text x="1897.0" y="1696.0" text-anchor="middle" class="nodedate">S: 2001</text>
+<rect x="1946.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="1983.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 32</text>
+<text x="1983.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="1983.0" y="1326.0" text-anchor="middle" class="nodename">Hiểu</text>
+<text x="1983.0" y="1366.0" text-anchor="middle" class="nodedate">1940 – 15-7</text>
+<rect x="2118.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2155.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 41 • HĐGT</text>
+<text x="2155.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2155.0" y="1326.0" text-anchor="middle" class="nodename">Thiềng</text>
+<text x="2155.0" y="1366.0" text-anchor="middle" class="nodedate">S: 10-10-1944</text>
+<rect x="2075.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2112.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 42</text>
+<text x="2112.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2112.0" y="1491.0" text-anchor="middle" class="nodename">Giỏi</text>
+<text x="2112.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1979</text>
+<rect x="2032.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2069.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 43</text>
+<text x="2069.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2069.0" y="1656.0" text-anchor="middle" class="nodename">Duy</text>
+<text x="2069.0" y="1696.0" text-anchor="middle" class="nodedate">S: 2002</text>
+<rect x="2118.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2155.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 44</text>
+<text x="2155.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn</text>
+<text x="2155.0" y="1656.0" text-anchor="middle" class="nodename">Quang Huy</text>
+<text x="2155.0" y="1696.0" text-anchor="middle" class="nodedate">S: 2007</text>
+<rect x="2204.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2241.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 45</text>
+<text x="2241.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2241.0" y="1491.0" text-anchor="middle" class="nodename">Nghiêm</text>
+<text x="2241.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1985</text>
+<rect x="2204.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2241.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 46</text>
+<text x="2241.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2241.0" y="1656.0" text-anchor="middle" class="nodename">Trung Kiên</text>
+<text x="2241.0" y="1696.0" text-anchor="middle" class="nodedate">S: 2007</text>
+<rect x="2290.0" y="1280.0" width="74" height="104" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<text x="2327.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 32 • Liệt sỹ</text>
+<text x="2327.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Viết</text>
+<text x="2327.0" y="1326.0" text-anchor="middle" class="nodename">Đức</text>
+<text x="2327.0" y="1366.0" text-anchor="middle" class="nodedate">1947 – 01-01-?</text>
+<rect x="2763.0" y="1115.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2800.0" y="1130.0" text-anchor="middle" class="nodebadge">Hộ 47</text>
+<text x="2800.0" y="1148.0" text-anchor="middle" class="nodename">Nguyễn Tất</text>
+<text x="2800.0" y="1161.0" text-anchor="middle" class="nodename">Tố</text>
+<text x="2800.0" y="1201.0" text-anchor="middle" class="nodedate">M: 4-5</text>
+<rect x="2763.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2800.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 48</text>
+<text x="2800.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2800.0" y="1326.0" text-anchor="middle" class="nodename">Đằng</text>
+<text x="2800.0" y="1366.0" text-anchor="middle" class="nodedate">M: 13-5</text>
+<rect x="2462.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2499.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 49</text>
+<text x="2499.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2499.0" y="1491.0" text-anchor="middle" class="nodename">Vân</text>
+<text x="2499.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1955</text>
+<rect x="2462.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2499.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 50</text>
+<text x="2499.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2499.0" y="1656.0" text-anchor="middle" class="nodename">Tiến</text>
+<text x="2499.0" y="1696.0" text-anchor="middle" class="nodedate">S: 1984</text>
+<rect x="2376.0" y="1775.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2413.0" y="1790.0" text-anchor="middle" class="nodebadge">Hộ 51</text>
+<text x="2413.0" y="1808.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2413.0" y="1821.0" text-anchor="middle" class="nodename">Vũ</text>
+<text x="2413.0" y="1861.0" text-anchor="middle" class="nodedate">S: 29-12-2008</text>
+<rect x="2462.0" y="1775.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2499.0" y="1790.0" text-anchor="middle" class="nodebadge">Hộ 52</text>
+<text x="2499.0" y="1808.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2499.0" y="1821.0" text-anchor="middle" class="nodename">Dũng</text>
+<text x="2499.0" y="1861.0" text-anchor="middle" class="nodedate">S: 20-7-2012</text>
+<rect x="2548.0" y="1775.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2585.0" y="1790.0" text-anchor="middle" class="nodebadge">Hộ 53</text>
+<text x="2585.0" y="1808.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2585.0" y="1821.0" text-anchor="middle" class="nodename">Bảo</text>
+<text x="2585.0" y="1861.0" text-anchor="middle" class="nodedate">S: 14-3-2015</text>
+<rect x="2677.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2714.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 54</text>
+<text x="2714.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2714.0" y="1491.0" text-anchor="middle" class="nodename">Võ</text>
+<text x="2714.0" y="1531.0" text-anchor="middle" class="nodedate">1957 – 27-7-?</text>
+<rect x="2677.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2714.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 55</text>
+<text x="2714.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn</text>
+<text x="2714.0" y="1656.0" text-anchor="middle" class="nodename">Thanh Trang</text>
+<text x="2714.0" y="1696.0" text-anchor="middle" class="nodedate">S: 1982</text>
+<rect x="2634.0" y="1775.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2671.0" y="1790.0" text-anchor="middle" class="nodebadge">Hộ 56</text>
+<text x="2671.0" y="1808.0" text-anchor="middle" class="nodename">Nguyễn Quốc</text>
+<text x="2671.0" y="1821.0" text-anchor="middle" class="nodename">Anh</text>
+<text x="2671.0" y="1861.0" text-anchor="middle" class="nodedate">S: 2008</text>
+<rect x="2720.0" y="1775.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2757.0" y="1790.0" text-anchor="middle" class="nodebadge">Hộ 57</text>
+<text x="2757.0" y="1808.0" text-anchor="middle" class="nodename">Nguyễn Thế</text>
+<text x="2757.0" y="1821.0" text-anchor="middle" class="nodename">Anh</text>
+<text x="2757.0" y="1861.0" text-anchor="middle" class="nodedate">S: 2013</text>
+<rect x="2892.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2929.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 58</text>
+<text x="2929.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2929.0" y="1491.0" text-anchor="middle" class="nodename">Khanh</text>
+<text x="2929.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1966</text>
+<rect x="2849.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2886.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 59</text>
+<text x="2886.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2886.0" y="1656.0" text-anchor="middle" class="nodename">Khiết</text>
+<text x="2886.0" y="1696.0" text-anchor="middle" class="nodedate">S: 1988</text>
+<rect x="2806.0" y="1775.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2843.0" y="1790.0" text-anchor="middle" class="nodebadge">Hộ 59*</text>
+<text x="2843.0" y="1808.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="2843.0" y="1821.0" text-anchor="middle" class="nodename">Thanh</text>
+<text x="2843.0" y="1861.0" text-anchor="middle" class="nodedate">S: 2016</text>
+<rect x="2892.0" y="1775.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="2929.0" y="1790.0" text-anchor="middle" class="nodebadge">Hộ 59</text>
+<text x="2929.0" y="1808.0" text-anchor="middle" class="nodename">Nguyễn</text>
+<text x="2929.0" y="1821.0" text-anchor="middle" class="nodename">Khánh Hòa</text>
+<text x="2929.0" y="1861.0" text-anchor="middle" class="nodedate">S: 2018</text>
+<rect x="2978.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3015.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 60</text>
+<text x="3015.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Quốc</text>
+<text x="3015.0" y="1656.0" text-anchor="middle" class="nodename">Huy</text>
+<text x="3015.0" y="1696.0" text-anchor="middle" class="nodedate">S: 2000</text>
+<rect x="3107.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3144.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 61</text>
+<text x="3144.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3144.0" y="1491.0" text-anchor="middle" class="nodename">Bội</text>
+<text x="3144.0" y="1531.0" text-anchor="middle" class="nodedate">S: 5-8-1974</text>
+<rect x="3064.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3101.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 62</text>
+<text x="3101.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3101.0" y="1656.0" text-anchor="middle" class="nodename">Bộ</text>
+<text x="3101.0" y="1696.0" text-anchor="middle" class="nodedate">S: 25-1-1995</text>
+<rect x="3150.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3187.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 63</text>
+<text x="3187.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Quốc</text>
+<text x="3187.0" y="1656.0" text-anchor="middle" class="nodename">Trưởng</text>
+<text x="3187.0" y="1696.0" text-anchor="middle" class="nodedate">S: 20-10-1997</text>
+<rect x="3365.0" y="1115.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3402.0" y="1130.0" text-anchor="middle" class="nodebadge">Hộ 64</text>
+<text x="3402.0" y="1148.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3402.0" y="1161.0" text-anchor="middle" class="nodename">Kính</text>
+<text x="3402.0" y="1201.0" text-anchor="middle" class="nodedate">S: 1938</text>
+<rect x="3236.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3273.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 65</text>
+<text x="3273.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3273.0" y="1326.0" text-anchor="middle" class="nodename">Lĩnh</text>
+<text x="3273.0" y="1366.0" text-anchor="middle" class="nodedate">S: 1975</text>
+<rect x="3236.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3273.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 66</text>
+<text x="3273.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3273.0" y="1491.0" text-anchor="middle" class="nodename">Phong</text>
+<text x="3273.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1996</text>
+<rect x="3365.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3402.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 67</text>
+<text x="3402.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3402.0" y="1326.0" text-anchor="middle" class="nodename">Quỳnh</text>
+<text x="3402.0" y="1366.0" text-anchor="middle" class="nodedate">S: 1980</text>
+<rect x="3322.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3359.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 68</text>
+<text x="3359.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn</text>
+<text x="3359.0" y="1491.0" text-anchor="middle" class="nodename">Quang Huy</text>
+<text x="3359.0" y="1531.0" text-anchor="middle" class="nodedate">S: 2001</text>
+<rect x="3408.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3445.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 69</text>
+<text x="3445.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Việt</text>
+<text x="3445.0" y="1491.0" text-anchor="middle" class="nodename">Anh</text>
+<text x="3445.0" y="1531.0" text-anchor="middle" class="nodedate">S: 2003</text>
+<rect x="3494.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3531.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 70</text>
+<text x="3531.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3531.0" y="1326.0" text-anchor="middle" class="nodename">Tĩnh</text>
+<text x="3531.0" y="1366.0" text-anchor="middle" class="nodedate">S: 1985</text>
+<rect x="3494.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3531.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 71</text>
+<text x="3531.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3531.0" y="1491.0" text-anchor="middle" class="nodename">Phú Trọng</text>
+<text x="3531.0" y="1531.0" text-anchor="middle" class="nodedate">S: 2011</text>
+<rect x="3752.0" y="785.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3789.0" y="800.0" text-anchor="middle" class="nodebadge">Hộ 72</text>
+<text x="3789.0" y="818.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3789.0" y="831.0" text-anchor="middle" class="nodename">Thủ</text>
+<text x="3789.0" y="871.0" text-anchor="middle" class="nodedate">M: 18-7</text>
+<rect x="3752.0" y="950.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3789.0" y="965.0" text-anchor="middle" class="nodebadge">Hộ 73</text>
+<text x="3789.0" y="983.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3789.0" y="996.0" text-anchor="middle" class="nodename">Tây</text>
+<text x="3789.0" y="1036.0" text-anchor="middle" class="nodedate">M: 5-5</text>
+<rect x="3752.0" y="1115.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3789.0" y="1130.0" text-anchor="middle" class="nodebadge">Hộ 74</text>
+<text x="3789.0" y="1148.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3789.0" y="1161.0" text-anchor="middle" class="nodename">Tục</text>
+<text x="3789.0" y="1201.0" text-anchor="middle" class="nodedate">M: 08-8-1971</text>
+<rect x="3666.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3703.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 75</text>
+<text x="3703.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3703.0" y="1326.0" text-anchor="middle" class="nodename">An</text>
+<text x="3703.0" y="1366.0" text-anchor="middle" class="nodedate">S: 1951</text>
+<rect x="3580.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3617.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 76</text>
+<text x="3617.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3617.0" y="1491.0" text-anchor="middle" class="nodename">Tuân</text>
+<text x="3617.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1980</text>
+<rect x="3580.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3617.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 77</text>
+<text x="3617.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3617.0" y="1656.0" text-anchor="middle" class="nodename">Giồng</text>
+<text x="3617.0" y="1696.0" text-anchor="middle" class="nodedate">S: 2000</text>
+<rect x="3709.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3746.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 78</text>
+<text x="3746.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3746.0" y="1491.0" text-anchor="middle" class="nodename">Trơn</text>
+<text x="3746.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1984</text>
+<rect x="3666.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3703.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 79</text>
+<text x="3703.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Minh</text>
+<text x="3703.0" y="1656.0" text-anchor="middle" class="nodename">Khánh</text>
+<text x="3703.0" y="1696.0" text-anchor="middle" class="nodedate">S: 2011</text>
+<rect x="3752.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3789.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 80</text>
+<text x="3789.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Gia</text>
+<text x="3789.0" y="1656.0" text-anchor="middle" class="nodename">Huy</text>
+<text x="3789.0" y="1696.0" text-anchor="middle" class="nodedate">S: 2012</text>
+<rect x="3838.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3875.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 81</text>
+<text x="3875.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3875.0" y="1326.0" text-anchor="middle" class="nodename">Đắc</text>
+<text x="3875.0" y="1366.0" text-anchor="middle" class="nodedate">S: 08-10-1961</text>
+<rect x="3924.0" y="1280.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3961.0" y="1295.0" text-anchor="middle" class="nodebadge">Hộ 82</text>
+<text x="3961.0" y="1313.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3961.0" y="1326.0" text-anchor="middle" class="nodename">Xương</text>
+<text x="3961.0" y="1366.0" text-anchor="middle" class="nodedate">S: 1964</text>
+<rect x="3924.0" y="1445.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3961.0" y="1460.0" text-anchor="middle" class="nodebadge">Hộ 83</text>
+<text x="3961.0" y="1478.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3961.0" y="1491.0" text-anchor="middle" class="nodename">Khương</text>
+<text x="3961.0" y="1531.0" text-anchor="middle" class="nodedate">S: 1992</text>
+<rect x="3924.0" y="1610.0" width="74" height="104" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
+<text x="3961.0" y="1625.0" text-anchor="middle" class="nodebadge">Hộ 84</text>
+<text x="3961.0" y="1643.0" text-anchor="middle" class="nodename">Nguyễn Văn</text>
+<text x="3961.0" y="1656.0" text-anchor="middle" class="nodename">Trường</text>
+<text x="3961.0" y="1669.0" text-anchor="middle" class="nodename">Giang</text>
+<text x="3961.0" y="1696.0" text-anchor="middle" class="nodedate">S: 10 - 7 -</text>
+<text x="3961.0" y="1706.0" text-anchor="middle" class="nodedate">2020</text>
+<text x="90" y="2185" class="footer" font-weight="bold">THỐNG KÊ TRÍCH XUẤT (2023): 93 ĐINH NAM (ĐỜI 1–8) • 81 HỘ (HỘ 04–84) • 500 THÀNH VIÊN TOÀN HỌ</text>
+<text x="90" y="2213" class="footer">Ghi chú chỉnh lý: Bao gồm Tiền Tổ trước 1818; Cụ Nguyễn Đức Thảo thuộc nhánh Cụ Nguyễn Văn Ngân; Nguyễn Văn Dao (trước ghi Giao/Đạo); năm mất khuyết được giữ nguyên ngày giỗ.</text>
+<text x="3994" y="2185" text-anchor="end" class="footer" font-weight="bold">THAY MẶT HỘI ĐỒNG GIA TỘC</text>
+<text x="3994" y="2213" text-anchor="end" class="footer" font-weight="bold">HỘI TRƯỞNG: NGUYỄN VĂN THIỀNG</text>
+</svg>
