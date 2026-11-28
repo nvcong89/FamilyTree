@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-parchment: #f9f4e8;
+    --bg-card: #fffdf8;
+    --wood-dark: #2c1e16;
+    --wood-mid: #4a3328;
+    --crimson: #8b1e1e;
+    --crimson-dark: #681212;
+    --bronze: #b8860b;
+    --bronze-light: #e6cfa3;
+  }
+
+  body {
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-parchment);
+    color: var(--wood-dark);
+  }
+
+  h1, h2, h3, .font-serif-vn {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+}
+
+/* Custom subtle scrollbars for warm parchment theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1e9d7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbbba0;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a58f6d;
+}
+
+/* Subtle paper grain & traditional border accents */
+.parchment-grid {
+  background-color: #faf5e9;
+  background-image:
+    radial-gradient(rgba(139, 30, 30, 0.045) 1px, transparent 1px),
+    radial-gradient(rgba(184, 134, 11, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Print optimization for A4 Family Book */
+@page {
+  size: A4 portrait;
+  margin: 16mm 14mm 18mm 14mm;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    overflow: visible !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-container {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .print-page-break {
+    page-break-before: always;
+    break-before: page;
+  }
+
+  .print-avoid-break {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
