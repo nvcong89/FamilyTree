@@ -493,8 +493,8 @@ export const TreeCanvas = forwardRef<TreeCanvasHandle, TreeCanvasProps>(
           }
           ctx.lineTo(edge.toX, edge.toY);
         }
-        ctx.strokeStyle = 'rgba(139, 69, 19, 0.45)';
-        ctx.lineWidth = Math.max(1.2, 1.75);
+        ctx.strokeStyle = 'rgba(139, 69, 19, 0.5)';
+        ctx.lineWidth = Math.max(1.75, 1.2 / vp.scale);
         ctx.stroke();
 
         if (hasHighlighted) {
@@ -512,7 +512,7 @@ export const TreeCanvas = forwardRef<TreeCanvasHandle, TreeCanvasProps>(
             ctx.lineTo(edge.toX, edge.toY);
           }
           ctx.strokeStyle = '#D97706';
-          ctx.lineWidth = 3.5;
+          ctx.lineWidth = Math.max(3.5, 2.5 / vp.scale);
           ctx.stroke();
         }
 
@@ -553,7 +553,7 @@ export const TreeCanvas = forwardRef<TreeCanvasHandle, TreeCanvasProps>(
 
         const hits: HitRegion[] = [];
         const hasSearch = searchHighlightIds.size > 0;
-        const ultraMacro = vp.scale < 0.22;
+        const ultraMacro = vp.scale < 0.14;
         const showFullDetails = vp.scale >= 0.44;
 
         // 4. Cards (Adaptive LOD directly in Canvas 2D — zero DOM stutter!)
@@ -614,7 +614,7 @@ export const TreeCanvas = forwardRef<TreeCanvasHandle, TreeCanvasProps>(
               ctx.fillStyle = fillColor;
               ctx.fillRect(card.x, card.y, card.w, card.h);
               ctx.strokeStyle = strokeColor;
-              ctx.lineWidth = isSel || isPath || isHit ? 5 : 2.5;
+              ctx.lineWidth = Math.max(2.5, (isSel || isPath || isHit ? 2.5 : 1.2) / vp.scale);
               ctx.strokeRect(card.x, card.y, card.w, card.h);
               ctx.globalAlpha = 1;
               continue;
@@ -880,14 +880,23 @@ export const TreeCanvas = forwardRef<TreeCanvasHandle, TreeCanvasProps>(
       }
       if (rulerLayerRef.current) {
         const pills = rulerLayerRef.current.children;
+        let lastRightEdge = -Infinity;
         for (let i = 0; i < layout.bands.length && i < pills.length; i++) {
           const band = layout.bands[i];
           const pill = pills[i] as HTMLElement;
           if (orientation === 'top-down') {
             const screenY = (band.pos + 24) * vp.scale + vp.y;
+            pill.style.opacity = '1';
             pill.style.transform = `translate3d(0, ${screenY}px, 0)`;
           } else {
             const screenX = (band.pos + 16) * vp.scale + vp.x;
+            const pillW = pill.offsetWidth || 72;
+            if (screenX < lastRightEdge + 6) {
+              pill.style.opacity = '0';
+            } else {
+              pill.style.opacity = '1';
+              lastRightEdge = screenX + pillW;
+            }
             pill.style.transform = `translate3d(${screenX}px, 0, 0)`;
           }
         }
@@ -909,7 +918,10 @@ export const TreeCanvas = forwardRef<TreeCanvasHandle, TreeCanvasProps>(
 
     useEffect(() => {
       return () => {
-        if (rafIdRef.current !== null) cancelAnimationFrame(rafIdRef.current);
+        if (rafIdRef.current !== null) {
+          cancelAnimationFrame(rafIdRef.current);
+          rafIdRef.current = null;
+        }
       };
     }, []);
 
@@ -1211,7 +1223,13 @@ export const TreeCanvas = forwardRef<TreeCanvasHandle, TreeCanvasProps>(
               key={`r-${band.generation}`}
               className="absolute top-0 left-0 whitespace-nowrap px-2.5 py-1 rounded-full bg-[#8B1E1E]/88 text-[#FDE68A] text-[10.5px] font-bold shadow-xs will-change-transform"
             >
-              {getGenerationLabel(band.generation)}
+              {orientation === 'left-right'
+                ? band.generation === -1
+                  ? 'Cao Tổ'
+                  : band.generation === 0
+                    ? 'Tằng Tổ'
+                    : `Đời ${band.generation}`
+                : getGenerationLabel(band.generation)}
             </div>
           ))}
         </div>
@@ -1267,10 +1285,10 @@ export const TreeCanvas = forwardRef<TreeCanvasHandle, TreeCanvasProps>(
             type="button"
             onClick={onCollapseDeep}
             className="px-2 py-1.5 rounded-lg hover:bg-[#F3E6CC] text-[#4A3328] text-xs font-medium flex items-center gap-1 cursor-pointer"
-            title="Thu gọn từ Đời 4 trở xuống"
+            title="Thu gọn từ Đời 3 trở xuống"
           >
             <Shrink className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">Gọn Đời 4+</span>
+            <span className="hidden sm:inline">Gọn Đời 3+</span>
           </button>
         </div>
 

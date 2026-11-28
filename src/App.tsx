@@ -56,7 +56,7 @@ export function App() {
   const [collapsedIds, setCollapsedIds] = useState<Set<string>>(() => {
     const initial = new Set<string>();
     for (const m of initialLoad.dataset.members) {
-      if (m.generation >= 4) initial.add(m.id);
+      if (m.generation >= 3) initial.add(m.id);
     }
     return initial;
   });
@@ -206,7 +206,7 @@ export function App() {
   const handleCollapseDeep = useCallback(() => {
     const next = new Set<string>();
     for (const m of dataset.members) {
-      if (m.generation >= 4) next.add(m.id);
+      if (m.generation >= 3) next.add(m.id);
     }
     setCollapsedIds(next);
   }, [dataset.members]);
